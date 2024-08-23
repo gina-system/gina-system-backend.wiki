@@ -24,9 +24,8 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 |data.certificate.expirationDate|String |SIM        |Expiry date of the certificate     |Check the API Pattern RFC|
 |data.certificate.issueDate     |String |SIM        |Issue date of the certificate      |Check the API Pattern RFC|
 
-<h3>Payload Example</h3>
   <details>
-
+    <summary><h3>Payload Example</h3></summary>
         ```json
         {
             "data": {
