@@ -27,6 +27,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 <h3>Payload Example</h3>
 
     <details>
+
         ```json
         {
             "data": {
@@ -46,6 +47,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
             }
         }
         ```
+
     </details>
 
 ### Response Body
