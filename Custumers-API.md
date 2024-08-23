@@ -6,7 +6,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 
 
 <details>
-  <summary><h1>Tst</h1></summary>
+  <summary><h1>Create Customer</h1></summary>
   
   ### Heading
   1. Foo
