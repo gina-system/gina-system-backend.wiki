@@ -251,6 +251,27 @@ Responde body will 204 No Content
 * Method: GET
 * URL: /api/v1/customers
 
+<h2>Query Params</h2>
+
+| Name                          | Type  | Required  | Description                                  |  Observation            |
+|-------------------------------|-------|-----------|----------------------------------------------|-------------------------|
+|pageNumber                     |Number |SIM        |The requested page number                     |                         |
+|pageSize                       |Number |NÃO        |The requested page size                       |                         |
+|sortDirection                  |String |NÃO        |Page o order                                  |ASC, DESC                |
+|createdAt                      |String |NÃO        |Date to be used to filter                     |                         |
+|updatedAt                      |String |NÃO        |Date to be used to filter                     |                         |
+|id                             |String |NÃO        |Custumer Id (Database Id)                     |                         |
+|name                           |String |NÃO        |Full name of the customer                     |                         |
+|cpf                            |String |NÃO        |CPF number                                    |                         |
+|brithDate                      |String |NÃO        |Date of birth                                 |                         |
+|phoneNumber                    |String |NÃO        |Contact phone number                          |                         |
+|email                          |String |NÃO        |Contact email address                         |                         |
+|referenceNumber                |String |NÃO        |External ID provided by the company           |                         |
+|certificateModel               |String |NÃO        |Enum (A1, A3, NEOID)                          |                         |
+|certificateExpirationDate      |String |NÃO        |Expiry date of the certificate                |                         |
+|certificateIssueDate           |String |NÃO        |Issue date of the certificate                 |                         |
+
+<h3>Payload Example</h3>
 <h2> Response Body </h2>
 
 | Path                          | Type  | Required  | Description                                  |  Observation            |
