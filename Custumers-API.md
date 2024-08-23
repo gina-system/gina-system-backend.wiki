@@ -23,7 +23,9 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 |data.certificate.model         |String |SIM        |Enum (A1, A3, NEOID)               |                         |
 |data.certificate.expirationDate|String |SIM        |Expiry date of the certificate     |Check the API Pattern RFC|
 |data.certificate.issueDate     |String |SIM        |Issue date of the certificate      |Check the API Pattern RFC|
-#### Payload Example
+
+<h3>Payload Example</h3>
+
 ```json
 {
     "data": {
