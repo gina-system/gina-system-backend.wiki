@@ -25,8 +25,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 |data.certificate.issueDate     |String |SIM        |Issue date of the certificate      |Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
-
-    <details>
+  <details>
 
         ```json
         {
@@ -48,7 +47,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
         }
         ```
 
-    </details>
+  </details>
 
 ### Response Body
 | Path                          | Type  | Required  | Description                                  |  Observation            |
