@@ -9,32 +9,33 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 * URL: /api/v1/customers
 ### Request Body
 
-| Path                          | Type  | Required  | Description             |  Observation |
-|-------------------------------|-------|-----------|-------------------------|--------------|
-|data.customer.name             |String |SIM        |Full name of the customer|              |
-|data.customer.cpf              |String |SIM        |CPF number               |              |
-|data.customer.brithDate        |String |SIM        |Date of birth            |              |
-|data.customer.phoneNumber      |String |SIM        |Contact phone number     |              |
-|data.customer.email            |String |SIM        |Contact email address    |              |
-|data.customer.referenceNumber  |String |SIM        |                         |              |
-|data.certificate.model         |String |SIM        |                         |              |
-|data.certificate.expirationDate|String |SIM        |                         |              |
-|data.certificate.issueDate     |String |SIM        |                         |              |
+| Path                          | Type  | Required  | Description                       |  Observation |
+|-------------------------------|-------|-----------|-----------------------------------|-------------------------|
+|data.customer.name             |String |SIM        |Full name of the customer          |                         |
+|data.customer.cpf              |String |SIM        |CPF number                         |                         |
+|data.customer.brithDate        |String |SIM        |Date of birth                      |Check the API Pattern RFC|
+|data.customer.phoneNumber      |String |SIM        |Contact phone number               |                         |
+|data.customer.email            |String |SIM        |Contact email address              |                         |
+|data.customer.referenceNumber  |String |SIM        |External ID provided by the company|                         |
+|data.certificate.model         |String |SIM        |Enum (A1, A3, NEOID)               |                         |
+|data.certificate.expirationDate|String |SIM        |Expiry date of the certificate     |                         |
+|data.certificate.issueDate     |String |SIM        |Issue date of the certificate      |                         |
+#### Payload Example
 ```json
 {
     "data": {
         "customer": {
-            "name": "string",
-            "cpf": "string",
-            "brithDate": "string",
-            "phoneNumber": "string",
-            "email": "string",
-            "referenceNumber": "string"
+            "name": "Mateus Gomes da Silva Cardoso",
+            "cpf": "85251056435",
+            "brithDate": "1997-04-18",
+            "phoneNumber": "+5561922222222",
+            "email": "mateus@gmail.com",
+            "referenceNumber": "39494944"
         },
         "certificate": {
-            "model": "string",
-            "expiration_date": "string",
-            "issue_date": "string"   
+            "model": "A1",
+            "expiration_date": "2025-08-23",
+            "issue_date": "2024-08-23"   
         }
     }
 }
