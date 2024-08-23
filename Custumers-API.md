@@ -4,6 +4,25 @@ DELETE Customer | DELETE -> /api/v1/customers/{ID}
 Find Customer   | GET -> /api/v1/customers/{ID}  
 Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)  
 
+
+<details>
+  <summary>Click me</summary>
+  
+  ### Heading
+  1. Foo
+  2. Bar
+     * Baz
+     * Qux
+
+  ### Some Javascript
+  ```js
+  function logSomething(something) {
+    console.log('Something', something);
+  }
+  ```
+</details>
+
+
 # Create Customer
 * Method: POST
 * URL: /api/v1/customers
