@@ -8,22 +8,6 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 <details>
   <summary><h1>Create Customer</h1></summary>
   
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
-
-  ### Some Javascript
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
-</details>
-
-
-# Create Customer
 * Method: POST
 * URL: /api/v1/customers
 ### Request Body
@@ -98,3 +82,5 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
     }
 }
 ```
+
+</details>
