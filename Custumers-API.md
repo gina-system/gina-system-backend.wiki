@@ -12,7 +12,19 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 * URL: /api/v1/customers
 
   <details>
-     <summary><h3>Request Body</h3></summary>
+     <summary><h2>Request Body</h2></summary>
+
+| Path                          | Type  | Required  | Description                       |  Observation            |
+|-------------------------------|-------|-----------|-----------------------------------|-------------------------|
+|data.customer.name             |String |SIM        |Full name of the customer          |                         |
+|data.customer.cpf              |String |SIM        |CPF number                         |                         |
+|data.customer.brithDate        |String |SIM        |Date of birth                      |Check the API Pattern RFC|
+|data.customer.phoneNumber      |String |SIM        |Contact phone number               |                         |
+|data.customer.email            |String |SIM        |Contact email address              |                         |
+|data.customer.referenceNumber  |String |SIM        |External ID provided by the company|                         |
+|data.certificate.model         |String |SIM        |Enum (A1, A3, NEOID)               |                         |
+|data.certificate.expirationDate|String |SIM        |Expiry date of the certificate     |Check the API Pattern RFC|
+|data.certificate.issueDate     |String |SIM        |Issue date of the certificate      |Check the API Pattern RFC|
   </details>
 
 ### Request Body
