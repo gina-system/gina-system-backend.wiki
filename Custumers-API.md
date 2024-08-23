@@ -18,8 +18,8 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 |data.customer.email            |String |SIM        |Contact email address              |                         |
 |data.customer.referenceNumber  |String |SIM        |External ID provided by the company|                         |
 |data.certificate.model         |String |SIM        |Enum (A1, A3, NEOID)               |                         |
-|data.certificate.expirationDate|String |SIM        |Expiry date of the certificate     |                         |
-|data.certificate.issueDate     |String |SIM        |Issue date of the certificate      |                         |
+|data.certificate.expirationDate|String |SIM        |Expiry date of the certificate     |Check the API Pattern RFC|
+|data.certificate.issueDate     |String |SIM        |Issue date of the certificate      |Check the API Pattern RFC|
 #### Payload Example
 ```json
 {
@@ -53,28 +53,28 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 |data.certificate.model         |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
 |data.certificate.expirationDate|String |SIM        |Expiry date of the certificate                |                         |
 |data.certificate.issueDate     |String |SIM        |Issue date of the certificate                 |                         |
-|data.audit.createdAt           |String |SIM        |Date of when the customer was registered      |                         |
-|data.audit.updatedAt           |String |SIM        |Date of the last update to the customer record|                         |
+|data.audit.createdAt           |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
+|data.audit.updatedAt           |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
 ```json
 {
     "data": {
         "customer": {
-            "id": "string",
-            "name": "string",
-            "cpf": "string",
-            "brithDate": "string",
-            "phoneNumber": "string",
-            "email": "string",
-            "referenceNumber": "string",
+            "id": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
+            "name": "Mateus Gomes da Silva Cardoso",
+            "cpf": "85251056435",
+            "brithDate": "1997-04-18",
+            "phoneNumber": "+5561922222222",
+            "email": "mateus@gmail.com",
+            "referenceNumber": "39494944",
         },
         "certificate": {
-            "model": "string",
-            "expiration_date": "string",
-            "issue_date": "string"   
+            "model": "A1",
+            "expiration_date": "2025-08-23",
+            "issue_date": "2024-08-23"   
         },
         "audit": {
-            "createdAt": "string",
-            "updatedAt": "string"
+            "createdAt": "2024-08-23",
+            "updatedAt": "2024-08-23"
         }
     }
 }
