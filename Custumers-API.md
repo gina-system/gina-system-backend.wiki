@@ -26,7 +26,25 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 
   <details>
     <summary><h3>Payload Example</h3></summary>
-
+    <code>
+{
+    "data": {
+        "customer": {
+            "name": "Mateus Gomes da Silva Cardoso",
+            "cpf": "85251056435",
+            "brithDate": "1997-04-18",
+            "phoneNumber": "+5561922222222",
+            "email": "mateus@gmail.com",
+            "referenceNumber": "39494944"
+        },
+        "certificate": {
+            "model": "A1",
+            "expiration_date": "2025-08-23",
+            "issue_date": "2024-08-23"   
+        }
+    }
+}
+    </code>
         ```json
         {
             "data": {
