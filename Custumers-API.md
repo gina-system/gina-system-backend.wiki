@@ -10,6 +10,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
   
 * Method: POST
 * URL: /api/v1/customers
+
 <h2>Request Body</h2>
 
 | Path                          | Type  | Required  | Description                       |  Observation            |
@@ -46,7 +47,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 }
 ```
 
-### Response Body
+<h2> Response Body </h2>
 | Path                          | Type  | Required  | Description                                  |  Observation            |
 |-------------------------------|-------|-----------|----------------------------------------------|-------------------------|
 |data.customer.id               |String |SIM        |Custumer Id (Database Id)                     |                         |
@@ -61,6 +62,9 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 |data.certificate.issueDate     |String |SIM        |Issue date of the certificate                 |                         |
 |data.audit.createdAt           |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
 |data.audit.updatedAt           |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
+
+<h3>Payload Example</h3>
+
 ```json
 {
     "data": {
