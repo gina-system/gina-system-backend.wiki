@@ -26,7 +26,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 
   <details>
     <summary><h3>Payload Example</h3></summary>
-    <code>
+    <pre><code>
 {
     "data": {
         "customer": {
@@ -44,7 +44,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
         }
     }
 }
-    </code>
+    </pre></code>
         ```json
         {
             "data": {
