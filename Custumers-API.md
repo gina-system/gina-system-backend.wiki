@@ -48,6 +48,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 ```
 
 <h2> Response Body </h2>
+
 | Path                          | Type  | Required  | Description                                  |  Observation            |
 |-------------------------------|-------|-----------|----------------------------------------------|-------------------------|
 |data.customer.id               |String |SIM        |Custumer Id (Database Id)                     |                         |
