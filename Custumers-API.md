@@ -10,6 +10,11 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
   
 * Method: POST
 * URL: /api/v1/customers
+
+  <details>
+     <summary><h3>Request Body</h3></summary>
+  </details>
+
 ### Request Body
 
 | Path                          | Type  | Required  | Description                       |  Observation            |
