@@ -24,35 +24,26 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 |data.certificate.expirationDate|String |SIM        |Expiry date of the certificate     |Check the API Pattern RFC|
 |data.certificate.issueDate     |String |SIM        |Issue date of the certificate      |Check the API Pattern RFC|
 
-  <details>
-    <summary><h3>Payload Example</h3></summary>
-    
-    ```json
-    {
-        "data": {
-            "customer": {
-                "id": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
-                "name": "Mateus Gomes da Silva Cardoso",
-                "cpf": "85251056435",
-                "brithDate": "1997-04-18",
-                "phoneNumber": "+5561922222222",
-                "email": "mateus@gmail.com",
-                "referenceNumber": "39494944",
-            },
-            "certificate": {
-                "model": "A1",
-                "expiration_date": "2025-08-23",
-                "issue_date": "2024-08-23"   
-            },
-            "audit": {
-                "createdAt": "2024-08-23",
-                "updatedAt": "2024-08-23"
-            }
+<h3>Payload Example</h3>
+```json
+{
+    "data": {
+        "customer": {
+            "name": "Mateus Gomes da Silva Cardoso",
+            "cpf": "85251056435",
+            "brithDate": "1997-04-18",
+            "phoneNumber": "+5561922222222",
+            "email": "mateus@gmail.com",
+            "referenceNumber": "39494944"
+        },
+        "certificate": {
+            "model": "A1",
+            "expiration_date": "2025-08-23",
+            "issue_date": "2024-08-23"   
         }
     }
-    ```
-
-  </details>
+}
+```
 
 ### Response Body
 | Path                          | Type  | Required  | Description                                  |  Observation            |
