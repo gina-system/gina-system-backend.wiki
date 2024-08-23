@@ -5,7 +5,7 @@ Find Customer   | GET -> /api/v1/customers/{ID}
 Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)  
 
 # Create Customer
-* Método: POST
+* Method: POST
 * URL: /api/v1/customers
 ### Request Body
 
