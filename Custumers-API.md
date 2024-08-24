@@ -337,7 +337,7 @@ Responde body will 204 No Content
 <h2> Response Body </h2>
 
 | Path                                         | Type  | Required  | Description                                  |  Observation            |
-|----------------------------------------=-----|-------|-----------|----------------------------------------------|-------------------------|
+|----------------------------------------------|-------|-----------|----------------------------------------------|-------------------------|
 |data.page.number                              |Number |SIM        |The requested page number                     |                         |
 |data.page.size                                |Number |SIM        |The requested page size                       |                         |
 |data.page.sortDirection                       |String |SIM        |Page order                                    |                         |
