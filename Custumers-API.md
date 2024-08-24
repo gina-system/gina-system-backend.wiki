@@ -170,20 +170,21 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 
 <h2> Response Body </h2>
 
-| Path                          | Type  | Required  | Description                                  |  Observation            |
-|-------------------------------|-------|-----------|----------------------------------------------|-------------------------|
-|data.customer.id               |String |SIM        |Custumer Id (Database Id)                     |                         |
-|data.customer.name             |String |SIM        |Full name of the customer                     |                         |
-|data.customer.cpf              |String |SIM        |CPF number                                    |                         |
-|data.customer.brithDate        |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
-|data.customer.phoneNumber      |String |SIM        |Contact phone number                          |                         |
-|data.customer.email            |String |SIM        |Contact email address                         |                         |
-|data.customer.referenceNumber  |String |SIM        |External ID provided by the company           |                         |
-|data.certificate.model         |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
-|data.certificate.expirationDate|String |SIM        |Expiry date of the certificate                |                         |
-|data.certificate.issueDate     |String |SIM        |Issue date of the certificate                 |                         |
-|data.audit.createdAt           |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
-|data.audit.updatedAt           |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
+| Path                             | Type  | Required  | Description                                  |  Observation            |
+|----------------------------------|-------|-----------|----------------------------------------------|-------------------------|
+|data.customer.id                  |String |SIM        |Custumer Id (Database Id)                     |                         |
+|data.customer.name                |String |SIM        |Full name of the customer                     |                         |
+|data.customer.cpf                 |String |SIM        |CPF number                                    |                         |
+|data.customer.brithDate           |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
+|data.customer.phoneNumber         |String |SIM        |Contact phone number                          |                         |
+|data.customer.email               |String |SIM        |Contact email address                         |                         |
+|data.customer.referenceNumber     |String |SIM        |External ID provided by the company           |                         |
+|data.certificate[*].id            |String |SIM        |Certificate Id (Database Id)                  |                         |
+|data.certificate[*].model         |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
+|data.certificate[*].expirationDate|String |SIM        |Expiry date of the certificate                |Check the API Pattern RFC|
+|data.certificate[*].issueDate     |String |SIM        |Issue date of the certificate                 |Check the API Pattern RFC|
+|data.audit.createdAt              |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
+|data.audit.updatedAt              |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
@@ -197,7 +198,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
             "brithDate": "1997-04-18",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
-            "referenceNumber": "39494944",
+            "referenceNumber": "39494944"
         },
         "certificate": [
             {
@@ -229,6 +230,12 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 * Method: DELETE
 * URL: /api/v1/customers/{ID}
 
+<h2>Path Variable</h2>
+
+| Name                          | Type  | Required  | Description                       |  Observation            |
+|-------------------------------|-------|-----------|-----------------------------------|-------------------------|
+|ID                             |String |SIM        |Custumer Id (Database Id)          |                         |
+
 <h2> Response Body </h2>
 
 Responde body will 204 No Content
@@ -241,22 +248,29 @@ Responde body will 204 No Content
 * Method: GET
 * URL: /api/v1/customers/{ID}
 
+<h2>Path Variable</h2>
+
+| Name                          | Type  | Required  | Description                       |  Observation            |
+|-------------------------------|-------|-----------|-----------------------------------|-------------------------|
+|ID                             |String |SIM        |Custumer Id (Database Id)          |                         |
+
 <h2> Response Body </h2>
 
-| Path                          | Type  | Required  | Description                                  |  Observation            |
-|-------------------------------|-------|-----------|----------------------------------------------|-------------------------|
-|data.customer.id               |String |SIM        |Custumer Id (Database Id)                     |                         |
-|data.customer.name             |String |SIM        |Full name of the customer                     |                         |
-|data.customer.cpf              |String |SIM        |CPF number                                    |                         |
-|data.customer.brithDate        |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
-|data.customer.phoneNumber      |String |SIM        |Contact phone number                          |                         |
-|data.customer.email            |String |SIM        |Contact email address                         |                         |
-|data.customer.referenceNumber  |String |SIM        |External ID provided by the company           |                         |
-|data.certificate.model         |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
-|data.certificate.expirationDate|String |SIM        |Expiry date of the certificate                |                         |
-|data.certificate.issueDate     |String |SIM        |Issue date of the certificate                 |                         |
-|data.audit.createdAt           |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
-|data.audit.updatedAt           |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
+| Path                             | Type  | Required  | Description                                  |  Observation            |
+|----------------------------------|-------|-----------|----------------------------------------------|-------------------------|
+|data.customer.id                  |String |SIM        |Custumer Id (Database Id)                     |                         |
+|data.customer.name                |String |SIM        |Full name of the customer                     |                         |
+|data.customer.cpf                 |String |SIM        |CPF number                                    |                         |
+|data.customer.brithDate           |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
+|data.customer.phoneNumber         |String |SIM        |Contact phone number                          |                         |
+|data.customer.email               |String |SIM        |Contact email address                         |                         |
+|data.customer.referenceNumber     |String |SIM        |External ID provided by the company           |                         |
+|data.certificate[*].id            |String |SIM        |Certificate Id (Database Id)                  |                         |
+|data.certificate[*].model         |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
+|data.certificate[*].expirationDate|String |SIM        |Expiry date of the certificate                |Check the API Pattern RFC|
+|data.certificate[*].issueDate     |String |SIM        |Issue date of the certificate                 |Check the API Pattern RFC|
+|data.audit.createdAt              |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
+|data.audit.updatedAt              |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
@@ -270,13 +284,22 @@ Responde body will 204 No Content
             "brithDate": "1997-04-18",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
-            "referenceNumber": "39494944",
+            "referenceNumber": "39494944"
         },
-        "certificate": {
-            "model": "A1",
-            "expiration_date": "2025-08-23",
-            "issue_date": "2024-08-23"   
-        },
+        "certificate": [
+            {
+                "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                "model": "A1",
+                "expiration_date": "2025-08-23",
+                "issue_date": "2024-08-23"   
+            },
+            {
+                "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                "model": "A3",
+                "expiration_date": "2026-11-10",
+                "issue_date": "2024-08-23"   
+            }
+        ],
         "audit": {
             "createdAt": "2024-08-23",
             "updatedAt": "2024-08-23"
@@ -362,11 +385,20 @@ Responde body will 204 No Content
                     "email": "mateus@gmail.com",
                     "referenceNumber": "39494944",
                 },
-                "certificate": {
-                    "model": "A1",
-                    "expiration_date": "2025-08-23",
-                    "issue_date": "2024-08-23"
-                },
+                "certificate": [
+                    {
+                        "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                        "model": "A1",
+                        "expiration_date": "2025-08-23",
+                        "issue_date": "2024-08-23"   
+                    },
+                    {
+                        "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                        "model": "A3",
+                        "expiration_date": "2026-11-10",
+                        "issue_date": "2024-08-23"   
+                    }
+                ],
                 "audit": {
                     "createdAt": "2024-08-23",
                     "updatedAt": "2024-08-23"
@@ -382,11 +414,20 @@ Responde body will 204 No Content
                     "email": "lucas@victor.com",
                     "referenceNumber": "43423444",
                 },
-                "certificate": {
-                    "model": "A1",
-                    "expiration_date": "2026-08-23",
-                    "issue_date": "2024-08-23"
-                },
+                "certificate": [
+                    {
+                        "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                        "model": "A1",
+                        "expiration_date": "2025-08-23",
+                        "issue_date": "2024-08-23"   
+                    },
+                    {
+                        "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                        "model": "A3",
+                        "expiration_date": "2026-11-10",
+                        "issue_date": "2024-08-23"   
+                    }
+                ],
                 "audit": {
                     "createdAt": "2024-08-23",
                     "updatedAt": "2024-08-23"
@@ -402,11 +443,20 @@ Responde body will 204 No Content
                     "email": "bruno@henrique.com",
                     "referenceNumber": "1312345554",
                 },
-                "certificate": {
-                    "model": "A1",
-                    "expiration_date": "2025-10-15",
-                    "issue_date": "2024-03-10"
-                },
+                "certificate": [
+                    {
+                        "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                        "model": "A1",
+                        "expiration_date": "2025-08-23",
+                        "issue_date": "2024-08-23"   
+                    },
+                    {
+                        "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                        "model": "A3",
+                        "expiration_date": "2026-11-10",
+                        "issue_date": "2024-08-23"   
+                    }
+                ],
                 "audit": {
                     "createdAt": "2024-08-23",
                     "updatedAt": "2024-08-23"
