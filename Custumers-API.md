@@ -34,13 +34,13 @@
         "certificates": [
             {
                 "model": "A1",
-                "expiration_date": "2025-08-23",
-                "issue_date": "2024-08-23"   
+                "expirationDate": "2025-08-23",
+                "issueDate": "2024-08-23"   
             },
             {
                 "model": "A3",
-                "expiration_date": "2026-11-10",
-                "issue_date": "2024-08-23"   
+                "expirationDate": "2026-11-10",
+                "issueDate": "2024-08-23"   
             }
         ]
     }
@@ -85,8 +85,8 @@
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
-                "expiration_date": "2025-08-23",
-                "issue_date": "2024-08-23",
+                "expirationDate": "2025-08-23",
+                "issueDate": "2024-08-23",
                 "audit": {
                     "createdAt": "2024-08-23",
                     "updatedAt": "2024-08-23"
@@ -95,8 +95,8 @@
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
-                "expiration_date": "2026-11-10",
-                "issue_date": "2024-08-23",
+                "expirationDate": "2026-11-10",
+                "issueDate": "2024-08-23",
                 "audit": {
                     "createdAt": "2024-08-23",
                     "updatedAt": "2024-08-23"
@@ -151,20 +151,20 @@
             "brithDate": "1997-04-18",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
-            "referenceNumber": "39494944",
+            "referenceNumber": "39494944"
         },
         "certificates": [
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
-                "expiration_date": "2025-08-23",
-                "issue_date": "2024-08-23"   
+                "expirationDate": "2025-08-23",
+                "issueDate": "2024-08-23"   
             },
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
-                "expiration_date": "2026-11-10",
-                "issue_date": "2024-08-23"   
+                "expirationDate": "2026-11-10",
+                "issueDate": "2024-08-23"   
             }
         ],
     }
@@ -209,8 +209,8 @@
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
-                "expiration_date": "2025-08-23",
-                "issue_date": "2024-08-23",
+                "expirationDate": "2025-08-23",
+                "issueDate": "2024-08-23",
                 "audit": {
                     "createdAt": "2024-08-23",
                     "updatedAt": "2024-08-23"
@@ -219,8 +219,8 @@
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
-                "expiration_date": "2026-11-10",
-                "issue_date": "2024-08-23",
+                "expirationDate": "2026-11-10",
+                "issueDate": "2024-08-23",
                 "audit": {
                     "createdAt": "2024-08-23",
                     "updatedAt": "2024-08-23"
@@ -305,8 +305,8 @@ Responde body will 204 No Content
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
-                "expiration_date": "2025-08-23",
-                "issue_date": "2024-08-23",
+                "expirationDate": "2025-08-23",
+                "issueDate": "2024-08-23",
                 "audit": {
                     "createdAt": "2024-08-23",
                     "updatedAt": "2024-08-23"
@@ -315,8 +315,8 @@ Responde body will 204 No Content
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
-                "expiration_date": "2026-11-10",
-                "issue_date": "2024-08-23",
+                "expirationDate": "2026-11-10",
+                "issueDate": "2024-08-23",
                 "audit": {
                     "createdAt": "2024-08-23",
                     "updatedAt": "2024-08-23"
@@ -390,8 +390,8 @@ Responde body will 204 No Content
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
-                "expiration_date": "2025-08-23",
-                "issue_date": "2024-08-23",
+                "expirationDate": "2025-08-23",
+                "issueDate": "2024-08-23",
                 "audit": {
                     "createdAt": "2024-08-23",
                     "updatedAt": "2024-08-23"
@@ -400,8 +400,8 @@ Responde body will 204 No Content
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
-                "expiration_date": "2026-11-10",
-                "issue_date": "2024-08-23",
+                "expirationDate": "2026-11-10",
+                "issueDate": "2024-08-23",
                 "audit": {
                     "createdAt": "2024-08-23",
                     "updatedAt": "2024-08-23"
@@ -530,14 +530,14 @@ Responde body will 204 No Content
                     "brithDate": "1997-04-18",
                     "phoneNumber": "+5561922222222",
                     "email": "mateus@gmail.com",
-                    "referenceNumber": "39494944",
+                    "referenceNumber": "39494944"
                 },
                 "certificates": [
                     {
                         "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                         "model": "A1",
-                        "expiration_date": "2025-08-23",
-                        "issue_date": "2024-08-23",
+                        "expirationDate": "2025-08-23",
+                        "issueDate": "2024-08-23",
                         "audit": {
                             "createdAt": "2024-08-23",
                             "updatedAt": "2024-08-23"
@@ -546,8 +546,8 @@ Responde body will 204 No Content
                     {
                         "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                         "model": "A3",
-                        "expiration_date": "2026-11-10",
-                        "issue_date": "2024-08-23",
+                        "expirationDate": "2026-11-10",
+                        "issueDate": "2024-08-23",
                         "audit": {
                             "createdAt": "2024-08-23",
                             "updatedAt": "2024-08-23"
@@ -567,14 +567,14 @@ Responde body will 204 No Content
                     "brithDate": "1999-01-20",
                     "phoneNumber": "+556193333333",
                     "email": "lucas@victor.com",
-                    "referenceNumber": "43423444",
+                    "referenceNumber": "43423444"
                 },
                 "certificates": [
                     {
                         "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                         "model": "A1",
-                        "expiration_date": "2025-08-23",
-                        "issue_date": "2024-08-23",
+                        "expirationDate": "2025-08-23",
+                        "issueDate": "2024-08-23",
                         "audit": {
                             "createdAt": "2024-08-23",
                             "updatedAt": "2024-08-23"
@@ -583,8 +583,8 @@ Responde body will 204 No Content
                     {
                         "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                         "model": "A3",
-                        "expiration_date": "2026-11-10",
-                        "issue_date": "2024-08-23",
+                        "expirationDate": "2026-11-10",
+                        "issueDate": "2024-08-23",
                         "audit": {
                             "createdAt": "2024-08-23",
                             "updatedAt": "2024-08-23"
@@ -610,8 +610,8 @@ Responde body will 204 No Content
                     {
                         "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                         "model": "A1",
-                        "expiration_date": "2025-08-23",
-                        "issue_date": "2024-08-23",
+                        "expirationDate": "2025-08-23",
+                        "issueDate": "2024-08-23",
                         "audit": {
                             "createdAt": "2024-08-23",
                             "updatedAt": "2024-08-23"
@@ -620,8 +620,8 @@ Responde body will 204 No Content
                     {
                         "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                         "model": "A3",
-                        "expiration_date": "2026-11-10",
-                        "issue_date": "2024-08-23",
+                        "expirationDate": "2026-11-10",
+                        "issueDate": "2024-08-23",
                         "audit": {
                             "createdAt": "2024-08-23",
                             "updatedAt": "2024-08-23"
