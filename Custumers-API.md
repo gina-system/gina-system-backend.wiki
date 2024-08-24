@@ -116,22 +116,23 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 * Method: PUT
 * URL: /api/v1/customers/{ID}
 
+<h2>Path Variable</h2>
+
+| Name                          | Type  | Required  | Description                       |  Observation            |
+|-------------------------------|-------|-----------|-----------------------------------|-------------------------|
+|ID                             |String |SIM        |Custumer Id (Database Id)          |                         |
+
 <h2>Request Body</h2>
 
-| Path                          | Type  | Required  | Description                       |  Observation            |
-|-------------------------------|-------|-----------|-----------------------------------|-------------------------|
-|data.customer.name             |String |SIM        |Full name of the customer          |                         |
-<h2>Request Body</h2>
-
-| Path                          | Type  | Required  | Description                       |  Observation            |
-|-------------------------------|-------|-----------|-----------------------------------|-------------------------|
-|data.customer.name             |String |SIM        |Full name of the customer          |                         |
-|data.customer.cpf              |String |SIM        |CPF number                         |                         |
-|data.customer.brithDate        |String |SIM        |Date of birth                      |Check the API Pattern RFC|
-|data.customer.phoneNumber      |String |SIM        |Contact phone number               |                         |
-|data.customer.email            |String |SIM        |Contact email address              |                         |
-|data.customer.referenceNumber  |String |SIM        |External ID provided by the company|                         |
-|data.certificate[*].id            |String |SIM        |Certificate Id (Database Id)   |                         |
+| Path                             | Type  | Required  | Description                       |  Observation            |
+|----------------------------------|-------|-----------|-----------------------------------|-------------------------|
+|data.customer.name                |String |SIM        |Full name of the customer          |                         |
+|data.customer.cpf                 |String |SIM        |CPF number                         |                         |
+|data.customer.brithDate           |String |SIM        |Date of birth                      |Check the API Pattern RFC|
+|data.customer.phoneNumber         |String |SIM        |Contact phone number               |                         |
+|data.customer.email               |String |SIM        |Contact email address              |                         |
+|data.customer.referenceNumber     |String |SIM        |External ID provided by the company|                         |
+|data.certificate[*].id            |String |SIM        |Certificate Id (Database Id)       |                         |
 |data.certificate[*].model         |String |SIM        |Enum (A1, A3, NEOID)               |                         |
 |data.certificate[*].expirationDate|String |SIM        |Expiry date of the certificate     |Check the API Pattern RFC|
 |data.certificate[*].issueDate     |String |SIM        |Issue date of the certificate      |Check the API Pattern RFC|
@@ -198,11 +199,20 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944",
         },
-        "certificate": {
-            "model": "A1",
-            "expiration_date": "2025-08-23",
-            "issue_date": "2024-08-23"   
-        },
+        "certificate": [
+            {
+                "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                "model": "A1",
+                "expiration_date": "2025-08-23",
+                "issue_date": "2024-08-23"   
+            },
+            {
+                "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                "model": "A3",
+                "expiration_date": "2026-11-10",
+                "issue_date": "2024-08-23"   
+            }
+        ],
         "audit": {
             "createdAt": "2024-08-23",
             "updatedAt": "2024-08-23"
