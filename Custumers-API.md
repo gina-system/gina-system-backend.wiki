@@ -1,10 +1,3 @@
-Create Customer | POST -> /api/v1/customers  
-Update Customer | PUT -> /api/v1/customers/{ID}  
-DELETE Customer | DELETE -> /api/v1/customers/{ID}  
-Find Customer   | GET -> /api/v1/customers/{ID}  
-Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)  
-
-
 <details>
   <summary><h1>Create Customer</h1></summary>
   
@@ -13,17 +6,17 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 
 <h2>Request Body</h2>
 
-| Path                             | Type  | Required  | Description                       |  Observation            |
-|----------------------------------|-------|-----------|-----------------------------------|-------------------------|
-|data.customer.name                |String |SIM        |Full name of the customer          |                         |
-|data.customer.cpf                 |String |SIM        |CPF number                         |                         |
-|data.customer.brithDate           |String |SIM        |Date of birth                      |Check the API Pattern RFC|
-|data.customer.phoneNumber         |String |SIM        |Contact phone number               |                         |
-|data.customer.email               |String |SIM        |Contact email address              |                         |
-|data.customer.referenceNumber     |String |SIM        |External ID provided by the company|                         |
-|data.certificate[*].model         |String |SIM        |Enum (A1, A3, NEOID)               |                         |
-|data.certificate[*].expirationDate|String |SIM        |Expiry date of the certificate     |Check the API Pattern RFC|
-|data.certificate[*].issueDate     |String |SIM        |Issue date of the certificate      |Check the API Pattern RFC|
+| Path                              | Type  | Required  | Description                       |  Observation            |
+|-------------------------------=---|-------|-----------|-----------------------------------|-------------------------|
+|data.customer.name                 |String |SIM        |Full name of the customer          |                         |
+|data.customer.cpf                  |String |SIM        |CPF number                         |                         |
+|data.customer.brithDate            |String |SIM        |Date of birth                      |Check the API Pattern RFC|
+|data.customer.phoneNumber          |String |SIM        |Contact phone number               |                         |
+|data.customer.email                |String |SIM        |Contact email address              |                         |
+|data.customer.referenceNumber      |String |SIM        |External ID provided by the company|                         |
+|data.certificates[*].model         |String |SIM        |Enum (A1, A3, NEOID)               |                         |
+|data.certificates[*].expirationDate|String |SIM        |Expiry date of the certificate     |Check the API Pattern RFC|
+|data.certificates[*].issueDate     |String |SIM        |Issue date of the certificate      |Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
@@ -38,7 +31,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944"
         },
-        "certificate": [
+        "certificates": [
             {
                 "model": "A1",
                 "expiration_date": "2025-08-23",
@@ -56,21 +49,21 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 
 <h2> Response Body </h2>
 
-| Path                             | Type  | Required  | Description                                  |  Observation            |
-|----------------------------------|-------|-----------|----------------------------------------------|-------------------------|
-|data.customer.id                  |String |SIM        |Custumer Id (Database Id)                     |                         |
-|data.customer.name                |String |SIM        |Full name of the customer                     |                         |
-|data.customer.cpf                 |String |SIM        |CPF number                                    |                         |
-|data.customer.brithDate           |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
-|data.customer.phoneNumber         |String |SIM        |Contact phone number                          |                         |
-|data.customer.email               |String |SIM        |Contact email address                         |                         |
-|data.customer.referenceNumber     |String |SIM        |External ID provided by the company           |                         |
-|data.certificate[*].id            |String |SIM        |Certificate Id (Database Id)                  |                         |
-|data.certificate[*].model         |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
-|data.certificate[*].expirationDate|String |SIM        |Expiry date of the certificate                |                         |
-|data.certificate[*].issueDate     |String |SIM        |Issue date of the certificate                 |                         |
-|data.audit.createdAt              |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
-|data.audit.updatedAt              |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
+| Path                              | Type  | Required  | Description                                  |  Observation            |
+|-------------------------------=---|-------|-----------|----------------------------------------------|-------------------------|
+|data.customer.id                   |String |SIM        |Custumer Id (Database Id)                     |                         |
+|data.customer.name                 |String |SIM        |Full name of the customer                     |                         |
+|data.customer.cpf                  |String |SIM        |CPF number                                    |                         |
+|data.customer.brithDate            |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
+|data.customer.phoneNumber          |String |SIM        |Contact phone number                          |                         |
+|data.customer.email                |String |SIM        |Contact email address                         |                         |
+|data.customer.referenceNumber      |String |SIM        |External ID provided by the company           |                         |
+|data.certificates[*].id            |String |SIM        |Certificate Id (Database Id)                  |                         |
+|data.certificates[*].model         |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
+|data.certificates[*].expirationDate|String |SIM        |Expiry date of the certificate                |                         |
+|data.certificates[*].issueDate     |String |SIM        |Issue date of the certificate                 |                         |
+|data.audit.createdAt               |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
+|data.audit.updatedAt               |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
@@ -86,7 +79,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944"
         },
-        "certificate": [
+        "certificates": [
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
@@ -124,18 +117,18 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 
 <h2>Request Body</h2>
 
-| Path                             | Type  | Required  | Description                       |  Observation            |
-|----------------------------------|-------|-----------|-----------------------------------|-------------------------|
-|data.customer.name                |String |SIM        |Full name of the customer          |                         |
-|data.customer.cpf                 |String |SIM        |CPF number                         |                         |
-|data.customer.brithDate           |String |SIM        |Date of birth                      |Check the API Pattern RFC|
-|data.customer.phoneNumber         |String |SIM        |Contact phone number               |                         |
-|data.customer.email               |String |SIM        |Contact email address              |                         |
-|data.customer.referenceNumber     |String |SIM        |External ID provided by the company|                         |
-|data.certificate[*].id            |String |SIM        |Certificate Id (Database Id)       |                         |
-|data.certificate[*].model         |String |SIM        |Enum (A1, A3, NEOID)               |                         |
-|data.certificate[*].expirationDate|String |SIM        |Expiry date of the certificate     |Check the API Pattern RFC|
-|data.certificate[*].issueDate     |String |SIM        |Issue date of the certificate      |Check the API Pattern RFC|
+| Path                              | Type  | Required  | Description                       |  Observation            |
+|-----------------------------------|-------|-----------|-----------------------------------|-------------------------|
+|data.customer.name                 |String |SIM        |Full name of the customer          |                         |
+|data.customer.cpf                  |String |SIM        |CPF number                         |                         |
+|data.customer.brithDate            |String |SIM        |Date of birth                      |Check the API Pattern RFC|
+|data.customer.phoneNumber          |String |SIM        |Contact phone number               |                         |
+|data.customer.email                |String |SIM        |Contact email address              |                         |
+|data.customer.referenceNumber      |String |SIM        |External ID provided by the company|                         |
+|data.certificates[*].id            |String |SIM        |Certificate Id (Database Id)       |                         |
+|data.certificates[*].model         |String |SIM        |Enum (A1, A3, NEOID)               |                         |
+|data.certificates[*].expirationDate|String |SIM        |Expiry date of the certificate     |Check the API Pattern RFC|
+|data.certificates[*].issueDate     |String |SIM        |Issue date of the certificate      |Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
@@ -150,7 +143,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944",
         },
-        "certificate": [
+        "certificates": [
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
@@ -170,21 +163,21 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 
 <h2> Response Body </h2>
 
-| Path                             | Type  | Required  | Description                                  |  Observation            |
-|----------------------------------|-------|-----------|----------------------------------------------|-------------------------|
-|data.customer.id                  |String |SIM        |Custumer Id (Database Id)                     |                         |
-|data.customer.name                |String |SIM        |Full name of the customer                     |                         |
-|data.customer.cpf                 |String |SIM        |CPF number                                    |                         |
-|data.customer.brithDate           |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
-|data.customer.phoneNumber         |String |SIM        |Contact phone number                          |                         |
-|data.customer.email               |String |SIM        |Contact email address                         |                         |
-|data.customer.referenceNumber     |String |SIM        |External ID provided by the company           |                         |
-|data.certificate[*].id            |String |SIM        |Certificate Id (Database Id)                  |                         |
-|data.certificate[*].model         |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
-|data.certificate[*].expirationDate|String |SIM        |Expiry date of the certificate                |Check the API Pattern RFC|
-|data.certificate[*].issueDate     |String |SIM        |Issue date of the certificate                 |Check the API Pattern RFC|
-|data.audit.createdAt              |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
-|data.audit.updatedAt              |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
+| Path                              | Type  | Required  | Description                                  |  Observation            |
+|-----------------------------------|-------|-----------|----------------------------------------------|-------------------------|
+|data.customer.id                   |String |SIM        |Custumer Id (Database Id)                     |                         |
+|data.customer.name                 |String |SIM        |Full name of the customer                     |                         |
+|data.customer.cpf                  |String |SIM        |CPF number                                    |                         |
+|data.customer.brithDate            |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
+|data.customer.phoneNumber          |String |SIM        |Contact phone number                          |                         |
+|data.customer.email                |String |SIM        |Contact email address                         |                         |
+|data.customer.referenceNumber      |String |SIM        |External ID provided by the company           |                         |
+|data.certificates[*].id            |String |SIM        |Certificate Id (Database Id)                  |                         |
+|data.certificates[*].model         |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
+|data.certificates[*].expirationDate|String |SIM        |Expiry date of the certificate                |Check the API Pattern RFC|
+|data.certificates[*].issueDate     |String |SIM        |Issue date of the certificate                 |Check the API Pattern RFC|
+|data.audit.createdAt               |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
+|data.audit.updatedAt               |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
@@ -200,7 +193,7 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944"
         },
-        "certificate": [
+        "certificates": [
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
@@ -256,21 +249,21 @@ Responde body will 204 No Content
 
 <h2> Response Body </h2>
 
-| Path                             | Type  | Required  | Description                                  |  Observation            |
-|----------------------------------|-------|-----------|----------------------------------------------|-------------------------|
-|data.customer.id                  |String |SIM        |Custumer Id (Database Id)                     |                         |
-|data.customer.name                |String |SIM        |Full name of the customer                     |                         |
-|data.customer.cpf                 |String |SIM        |CPF number                                    |                         |
-|data.customer.brithDate           |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
-|data.customer.phoneNumber         |String |SIM        |Contact phone number                          |                         |
-|data.customer.email               |String |SIM        |Contact email address                         |                         |
-|data.customer.referenceNumber     |String |SIM        |External ID provided by the company           |                         |
-|data.certificate[*].id            |String |SIM        |Certificate Id (Database Id)                  |                         |
-|data.certificate[*].model         |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
-|data.certificate[*].expirationDate|String |SIM        |Expiry date of the certificate                |Check the API Pattern RFC|
-|data.certificate[*].issueDate     |String |SIM        |Issue date of the certificate                 |Check the API Pattern RFC|
-|data.audit.createdAt              |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
-|data.audit.updatedAt              |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
+| Path                              | Type  | Required  | Description                                  |  Observation            |
+|-----------------------------------|-------|-----------|----------------------------------------------|-------------------------|
+|data.customer.id                   |String |SIM        |Custumer Id (Database Id)                     |                         |
+|data.customer.name                 |String |SIM        |Full name of the customer                     |                         |
+|data.customer.cpf                  |String |SIM        |CPF number                                    |                         |
+|data.customer.brithDate            |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
+|data.customer.phoneNumber          |String |SIM        |Contact phone number                          |                         |
+|data.customer.email                |String |SIM        |Contact email address                         |                         |
+|data.customer.referenceNumber      |String |SIM        |External ID provided by the company           |                         |
+|data.certificates[*].id            |String |SIM       |Certificate Id (Database Id)                  |                         |
+|data.certificates[*].model         |String |SIM       |Enum (A1, A3, NEOID)                          |                         |
+|data.certificates[*].expirationDate|String |SIM       |Expiry date of the certificate                |Check the API Pattern RFC|
+|data.certificates[*].issueDate     |String |SIM       |Issue date of the certificate                 |Check the API Pattern RFC|
+|data.audit.createdAt               |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
+|data.audit.updatedAt               |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
@@ -286,7 +279,7 @@ Responde body will 204 No Content
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944"
         },
-        "certificate": [
+        "certificates": [
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
@@ -332,36 +325,37 @@ Responde body will 204 No Content
 |phoneNumber                    |String |NÃO        |Contact phone number                          |                         |
 |email                          |String |NÃO        |Contact email address                         |                         |
 |referenceNumber                |String |NÃO        |External ID provided by the company           |                         |
+|certificateId                  |String |NÃO        |Certificate Id (Database Id)                  |                         |
 |certificateModel               |String |NÃO        |Enum (A1, A3, NEOID)                          |                         |
 |certificateExpirationDate      |String |NÃO        |Expiry date of the certificate                |                         |
 |certificateIssueDate           |String |NÃO        |Issue date of the certificate                 |                         |
 
 <h3>URL Example</h3>
 
-`/api/v1/customers?pageNumber=1&pageSize=10&sortDirection=ASC&createdAt=2024-04-22&updatedAt=2025-04-22&id=e3e8de7c-d0b1-4d46-8c9a-df28e2e62526&name=Mateus&cpf=85251056435&brithDate=1997-04-18&phoneNumber=61922222222&email=mateus@gmail&referenceNumber=39494944&certificateModel=A1&certificateExpirationDate=2025-08-23&certificateIssueDate=2024-08-23`
+`/api/v1/customers?pageNumber=1&pageSize=10&sortDirection=ASC&createdAt=2024-04-22&updatedAt=2025-04-22&id=e3e8de7c-d0b1-4d46-8c9a-df28e2e62526&name=Mateus&cpf=85251056435&brithDate=1997-04-18&phoneNumber=61922222222&email=mateus@gmail&referenceNumber=39494944&certificateId=2c28d9ae-0a58-4cf3-be59-4515f172d76e&certificateModel=A1&certificateExpirationDate=2025-08-23&certificateIssueDate=2024-08-23`
 
 <h2> Response Body </h2>
 
-| Path                                        | Type  | Required  | Description                                  |  Observation            |
-|---------------------------------------------|-------|-----------|----------------------------------------------|-------------------------|
-|data.page.number                             |Number |SIM        |The requested page number                     |                         |
-|data.page.size                               |Number |SIM        |The requested page size                       |                         |
-|data.page.sortDirection                      |String |SIM        |Page order                                    |                         |
-|data.page.createdAt                          |String |SIM        |Date to be used to filter                     |                         |
-|data.page.updatedAt                          |String |SIM        |Date to be used to filter                     |                         |
-|data.result[*].customer.id                   |String |SIM        |Custumer Id (Database Id)                     |                         |
-|data.result[*].customer.name                 |String |SIM        |Full name of the customer                     |                         |
-|data.result[*].customer.cpf                  |String |SIM        |CPF number                                    |                         |
-|data.result[*].customer.brithDate            |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
-|data.result[*].customer.phoneNumber          |String |SIM        |Contact phone number                          |                         |
-|data.result[*].customer.email                |String |SIM        |Contact email address                         |                         |
-|data.result[*].customer.referenceNumber      |String |SIM        |External ID provided by the company           |                         |
-|data.result[*].certificate[*].id             |String |SIM        |Certificate Id (Database Id)                  |                         |
-|data.result[*].certificate[*].model          |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
-|data.result[*].certificate[*].expirationDate |String |SIM        |Expiry date of the certificate                |                         |
-|data.result[*].certificate[*].issueDate      |String |SIM        |Issue date of the certificate                 |                         |
-|data.result[*].audit.createdAt               |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
-|data.result[*].audit.updatedAt               |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
+| Path                                         | Type  | Required  | Description                                  |  Observation            |
+|----------------------------------------=-----|-------|-----------|----------------------------------------------|-------------------------|
+|data.page.number                              |Number |SIM        |The requested page number                     |                         |
+|data.page.size                                |Number |SIM        |The requested page size                       |                         |
+|data.page.sortDirection                       |String |SIM        |Page order                                    |                         |
+|data.page.createdAt                           |String |SIM        |Date to be used to filter                     |                         |
+|data.page.updatedAt                           |String |SIM        |Date to be used to filter                     |                         |
+|data.result[*].customer.id                    |String |SIM        |Custumer Id (Database Id)                     |                         |
+|data.result[*].customer.name                  |String |SIM        |Full name of the customer                     |                         |
+|data.result[*].customer.cpf                   |String |SIM        |CPF number                                    |                         |
+|data.result[*].customer.brithDate             |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
+|data.result[*].customer.phoneNumber           |String |SIM        |Contact phone number                          |                         |
+|data.result[*].customer.email                 |String |SIM        |Contact email address                         |                         |
+|data.result[*].customer.referenceNumber       |String |SIM        |External ID provided by the company           |                         |
+|data.result[*].certificates[*].id             |String |SIM        |Certificate Id (Database Id)                  |                         |
+|data.result[*].certificates[*].model          |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
+|data.result[*].certificates[*].expirationDate |String |SIM        |Expiry date of the certificate                |                         |
+|data.result[*].certificates[*].issueDate      |String |SIM        |Issue date of the certificate                 |                         |
+|data.result[*].audit.createdAt                |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
+|data.result[*].audit.updatedAt                |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
@@ -386,7 +380,7 @@ Responde body will 204 No Content
                     "email": "mateus@gmail.com",
                     "referenceNumber": "39494944",
                 },
-                "certificate": [
+                "certificates": [
                     {
                         "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                         "model": "A1",
@@ -415,7 +409,7 @@ Responde body will 204 No Content
                     "email": "lucas@victor.com",
                     "referenceNumber": "43423444",
                 },
-                "certificate": [
+                "certificates": [
                     {
                         "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                         "model": "A1",
@@ -444,7 +438,7 @@ Responde body will 204 No Content
                     "email": "bruno@henrique.com",
                     "referenceNumber": "1312345554",
                 },
-                "certificate": [
+                "certificates": [
                     {
                         "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                         "model": "A1",
