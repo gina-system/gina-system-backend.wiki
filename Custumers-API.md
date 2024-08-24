@@ -26,7 +26,7 @@
         "customer": {
             "name": "Mateus Gomes da Silva Cardoso",
             "cpf": "85251056435",
-            "brithDate": "1997-04-18",
+            "brithDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944"
@@ -34,13 +34,13 @@
         "certificates": [
             {
                 "model": "A1",
-                "expirationDate": "2025-08-23",
-                "issueDate": "2024-08-23"   
+                "expirationDate": "2025-08-23T00:00:00.000Z",
+                "issueDate": "2024-08-23T00:00:00.000Z"   
             },
             {
                 "model": "A3",
-                "expirationDate": "2026-11-10",
-                "issueDate": "2024-08-23"   
+                "expirationDate": "2026-11-10T00:00:00.000Z",
+                "issueDate": "2024-08-23T00:00:00.000Z"   
             }
         ]
     }
@@ -76,7 +76,7 @@
             "id": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
             "name": "Mateus Gomes da Silva Cardoso",
             "cpf": "85251056435",
-            "brithDate": "1997-04-18",
+            "brithDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944"
@@ -85,27 +85,27 @@
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
-                "expirationDate": "2025-08-23",
-                "issueDate": "2024-08-23",
+                "expirationDate": "2025-08-23T00:00:00.000Z",
+                "issueDate": "2024-08-23T00:00:00.000Z",
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             },
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
-                "expirationDate": "2026-11-10",
-                "issueDate": "2024-08-23",
+                "expirationDate": "2026-11-10T00:00:00.000Z",
+                "issueDate": "2024-08-23T00:00:00.000Z",
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             }
         ],
         "audit": {
-            "createdAt": "2024-08-23",
-            "updatedAt": "2024-08-23"
+            "createdAt": "2024-08-23T00:00:00.000Z",
+            "updatedAt": "2024-08-23T00:00:00.000Z"
         }
     }
 }
@@ -148,7 +148,7 @@
         "customer": {
             "name": "Mateus Gomes da Silva Cardoso",
             "cpf": "85251056435",
-            "brithDate": "1997-04-18",
+            "brithDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944"
@@ -157,14 +157,14 @@
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
-                "expirationDate": "2025-08-23",
-                "issueDate": "2024-08-23"   
+                "expirationDate": "2024-08-23T00:00:00.000Z",
+                "issueDate": "2024-08-23T00:00:00.000Z"   
             },
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
-                "expirationDate": "2026-11-10",
-                "issueDate": "2024-08-23"   
+                "expirationDate": "2026-11-10T00:00:00.000Z",
+                "issueDate": "2024-08-23T00:00:00.000Z"   
             }
         ],
     }
@@ -200,7 +200,7 @@
             "id": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
             "name": "Mateus Gomes da Silva Cardoso",
             "cpf": "85251056435",
-            "brithDate": "1997-04-18",
+            "brithDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944"
@@ -209,27 +209,27 @@
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
-                "expirationDate": "2025-08-23",
+                "expirationDate": "2025-08-23T00:00:00.000Z",
                 "issueDate": "2024-08-23",
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             },
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
-                "expirationDate": "2026-11-10",
-                "issueDate": "2024-08-23",
+                "expirationDate": "2026-11-10T00:00:00.000Z",
+                "issueDate": "2024-08-23T00:00:00.000Z",
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             }
         ],
         "audit": {
-            "createdAt": "2024-08-23",
-            "updatedAt": "2024-08-23"
+            "createdAt": "2024-08-23T00:00:00.000Z",
+            "updatedAt": "2024-08-23T00:00:00.000Z"
         }
     }
 }
@@ -296,7 +296,7 @@ Responde body will 204 No Content
             "id": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
             "name": "Mateus Gomes da Silva Cardoso",
             "cpf": "85251056435",
-            "brithDate": "1997-04-18",
+            "brithDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944"
@@ -305,27 +305,27 @@ Responde body will 204 No Content
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
-                "expirationDate": "2025-08-23",
-                "issueDate": "2024-08-23",
+                "expirationDate": "2025-08-23T00:00:00.000Z",
+                "issueDate": "2024-08-23T00:00:00.000Z",
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             },
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
-                "expirationDate": "2026-11-10",
-                "issueDate": "2024-08-23",
+                "expirationDate": "2026-11-10T00:00:00.000Z",
+                "issueDate": "2024-08-23T00:00:00.000Z",
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             }
         ],
         "audit": {
-            "createdAt": "2024-08-23",
-            "updatedAt": "2024-08-23"
+            "createdAt": "2024-08-23T00:00:00.000Z",
+            "updatedAt": "2024-08-23T00:00:00.000Z"
         }
     }
 }
@@ -381,7 +381,7 @@ Responde body will 204 No Content
             "id": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
             "name": "Mateus Gomes da Silva Cardoso",
             "cpf": "85251056435",
-            "brithDate": "1997-04-18",
+            "brithDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944"
@@ -390,21 +390,21 @@ Responde body will 204 No Content
             {
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
-                "expirationDate": "2025-08-23",
-                "issueDate": "2024-08-23",
+                "expirationDate": "2025-08-23T00:00:00.000Z",
+                "issueDate": "2024-08-23T00:00:00.000Z",
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             },
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
-                "expirationDate": "2026-11-10",
-                "issueDate": "2024-08-23",
+                "expirationDate": "2026-11-10T00:00:00.000Z",
+                "issueDate": "2024-08-23T00:00:00.000Z",
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             }
         ],
@@ -412,40 +412,40 @@ Responde body will 204 No Content
             {
                 "id": "79aae333-9045-4269-a2da-5d458b170b61",
                 "type": "BIRTHDAY",
-                "triggerDate": "2025-04-18",
+                "triggerDate": "2025-04-18T00:00:00.000Z",
                 "triggeredDate": null,
                 "isManualTrigger": null,
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             },
             {
                 "id": "d5cf4391-d803-4fec-a94c-db4f53182ea3",
                 "type": "CERTIFICATE_EXPIRATION",
-                "triggerDate": "2025-08-20",
+                "triggerDate": "2024-08-20T00:00:00.000Z",
                 "triggeredDate": null,
                 "isManualTrigger": null,
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             },
             {
                 "id": "f1fb60c5-6ef0-46f5-9e92-bcafb310ead1",
                 "type": "CERTIFICATE_EXPIRATION",
-                "triggerDate": "2026-11-08",
+                "triggerDate": "2026-11-08T00:00:00.000Z",
                 "triggeredDate": null,
                 "isManualTrigger": null,
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             }
         ],
         "audit": {
-            "createdAt": "2024-08-23",
-            "updatedAt": "2024-08-23"
+            "createdAt": "2024-08-23T00:00:00.000Z",
+            "updatedAt": "2024-08-23T00:00:00.000Z"
         }
     }
 }
@@ -482,7 +482,7 @@ Responde body will 204 No Content
 
 <h3>URL Example</h3>
 
-`/api/v1/customers?pageNumber=1&pageSize=10&sortDirection=ASC&createdAt=2024-04-22&updatedAt=2025-04-22&id=e3e8de7c-d0b1-4d46-8c9a-df28e2e62526&name=Mateus&cpf=85251056435&brithDate=1997-04-18&phoneNumber=61922222222&email=mateus@gmail&referenceNumber=39494944&certificateId=2c28d9ae-0a58-4cf3-be59-4515f172d76e&certificateModel=A1&certificateExpirationDate=2025-08-23&certificateIssueDate=2024-08-23`
+`/api/v1/customers?pageNumber=1&pageSize=10&sortDirection=ASC&createdAt=2024-04-24T00:00:00.000Z&updatedAt=2025-04-22T00:00:00.000Z&id=e3e8de7c-d0b1-4d46-8c9a-df28e2e62526&name=Mateus&cpf=85251056435&brithDate=1997-04-18T00:00:00.000Z&phoneNumber=61922222222&email=mateus@gmail&referenceNumber=39494944&certificateId=2c28d9ae-0a58-4cf3-be59-4515f172d76e&certificateModel=A1&certificateExpirationDate=2025-08-23T00:00:00.000Z&certificateIssueDate=2024-08-23T00:00:00.000Z`
 
 <h2> Response Body </h2>
 
@@ -518,8 +518,8 @@ Responde body will 204 No Content
             "number": 1,
             "size": 10,
             "sortDirection": "ASC",
-            "createdAt": "2024-04-22",
-            "updatedAt": "2025-04-22"
+            "createdAt": "2024-04-22T00:00:00.000Z",
+            "updatedAt": "2025-04-22T00:00:00.000Z"
         },
         "result": [
             {
@@ -527,7 +527,7 @@ Responde body will 204 No Content
                     "id": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
                     "name": "Mateus Gomes da Silva Cardoso",
                     "cpf": "85251056435",
-                    "brithDate": "1997-04-18",
+                    "brithDate": "1997-04-18T00:00:00.000Z",
                     "phoneNumber": "+5561922222222",
                     "email": "mateus@gmail.com",
                     "referenceNumber": "39494944"
@@ -536,27 +536,27 @@ Responde body will 204 No Content
                     {
                         "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                         "model": "A1",
-                        "expirationDate": "2025-08-23",
-                        "issueDate": "2024-08-23",
+                        "expirationDate": "2025-08-23T00:00:00.000Z",
+                        "issueDate": "2024-08-23T00:00:00.000Z",
                         "audit": {
-                            "createdAt": "2024-08-23",
-                            "updatedAt": "2024-08-23"
+                            "createdAt": "2024-08-23T00:00:00.000Z",
+                            "updatedAt": "2024-08-23T00:00:00.000Z"
                         }
                     },
                     {
                         "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                         "model": "A3",
-                        "expirationDate": "2026-11-10",
-                        "issueDate": "2024-08-23",
+                        "expirationDate": "2026-11-10T00:00:00.000Z",
+                        "issueDate": "2024-08-23T00:00:00.000Z",
                         "audit": {
-                            "createdAt": "2024-08-23",
-                            "updatedAt": "2024-08-23"
+                            "createdAt": "2024-08-23T00:00:00.000Z",
+                            "updatedAt": "2024-08-23T00:00:00.000Z"
                         }
                     }
                 ],
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             },
             {
@@ -564,7 +564,7 @@ Responde body will 204 No Content
                     "id": "2673b90e-9b16-45b9-9d65-33b8415dc13b",
                     "name": "Lucas Victor",
                     "cpf": "20577380001",
-                    "brithDate": "1999-01-20",
+                    "brithDate": "1999-01-20T00:00:00.000Z",
                     "phoneNumber": "+556193333333",
                     "email": "lucas@victor.com",
                     "referenceNumber": "43423444"
@@ -573,27 +573,27 @@ Responde body will 204 No Content
                     {
                         "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                         "model": "A1",
-                        "expirationDate": "2025-08-23",
-                        "issueDate": "2024-08-23",
+                        "expirationDate": "2025-08-23T00:00:00.000Z",
+                        "issueDate": "2024-08-23T00:00:00.000Z",
                         "audit": {
-                            "createdAt": "2024-08-23",
-                            "updatedAt": "2024-08-23"
+                            "createdAt": "2024-08-23T00:00:00.000Z",
+                            "updatedAt": "2024-08-23T00:00:00.000Z"
                         }
                     },
                     {
                         "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                         "model": "A3",
-                        "expirationDate": "2026-11-10",
-                        "issueDate": "2024-08-23",
+                        "expirationDate": "2026-11-10T00:00:00.000Z",
+                        "issueDate": "2024-08-23T00:00:00.000Z",
                         "audit": {
-                            "createdAt": "2024-08-23",
-                            "updatedAt": "2024-08-23"
+                            "createdAt": "2024-08-23T00:00:00.000Z",
+                            "updatedAt": "2024-08-23T00:00:00.000Z"
                         }
                     }
                 ],
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             },
             {
@@ -601,7 +601,7 @@ Responde body will 204 No Content
                     "id": "2673b90e-9b16-45b9-9d65-33b8415dc13b",
                     "name": "Bruno Henrique",
                     "cpf": "37155287458",
-                    "brithDate": "2000-01-20",
+                    "brithDate": "2000-01-20T00:00:00.000Z",
                     "phoneNumber": "+556194444444",
                     "email": "bruno@henrique.com",
                     "referenceNumber": "1312345554"
@@ -610,27 +610,27 @@ Responde body will 204 No Content
                     {
                         "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                         "model": "A1",
-                        "expirationDate": "2025-08-23",
-                        "issueDate": "2024-08-23",
+                        "expirationDate": "2025-08-23T00:00:00.000Z",
+                        "issueDate": "2024-08-23T00:00:00.000Z",
                         "audit": {
-                            "createdAt": "2024-08-23",
-                            "updatedAt": "2024-08-23"
+                            "createdAt": "2024-08-23T00:00:00.000Z",
+                            "updatedAt": "2024-08-23T00:00:00.000Z"
                         }
                     },
                     {
                         "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                         "model": "A3",
-                        "expirationDate": "2026-11-10",
-                        "issueDate": "2024-08-23",
+                        "expirationDate": "2026-11-10T00:00:00.000Z",
+                        "issueDate": "2024-08-23T00:00:00.000Z",
                         "audit": {
-                            "createdAt": "2024-08-23",
-                            "updatedAt": "2024-08-23"
+                            "createdAt": "2024-08-23T00:00:00.000Z",
+                            "updatedAt": "2024-08-23T00:00:00.000Z"
                         }
                     }
                 ],
                 "audit": {
-                    "createdAt": "2024-08-23",
-                    "updatedAt": "2024-08-23"
+                    "createdAt": "2024-08-23T00:00:00.000Z",
+                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             }
         ]
