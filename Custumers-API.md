@@ -50,7 +50,7 @@
 <h2> Response Body </h2>
 
 | Path                              | Type  | Required  | Description                                  |  Observation            |
-|-------------------------------=---|-------|-----------|----------------------------------------------|-------------------------|
+|-----------------------------------|-------|-----------|----------------------------------------------|-------------------------|
 |data.customer.id                   |String |SIM        |Custumer Id (Database Id)                     |                         |
 |data.customer.name                 |String |SIM        |Full name of the customer                     |                         |
 |data.customer.cpf                  |String |SIM        |CPF number                                    |                         |
