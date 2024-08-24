@@ -7,7 +7,7 @@
 <h2>Request Body</h2>
 
 | Path                              | Type  | Required  | Description                       |  Observation            |
-|-------------------------------=---|-------|-----------|-----------------------------------|-------------------------|
+|-----------------------------------|-------|-----------|-----------------------------------|-------------------------|
 |data.customer.name                 |String |SIM        |Full name of the customer          |                         |
 |data.customer.cpf                  |String |SIM        |CPF number                         |                         |
 |data.customer.brithDate            |String |SIM        |Date of birth                      |Check the API Pattern RFC|
