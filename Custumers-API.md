@@ -117,6 +117,10 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 * URL: /api/v1/customers/{ID}
 
 <h2>Request Body</h2>
+
+| Path                          | Type  | Required  | Description                       |  Observation            |
+|-------------------------------|-------|-----------|-----------------------------------|-------------------------|
+|data.customer.name             |String |SIM        |Full name of the customer          |                         |
 <h2>Request Body</h2>
 
 | Path                          | Type  | Required  | Description                       |  Observation            |
@@ -127,9 +131,10 @@ Search Customer | GET -> /api/v1/customers (Aqui vai ter vários query params)
 |data.customer.phoneNumber      |String |SIM        |Contact phone number               |                         |
 |data.customer.email            |String |SIM        |Contact email address              |                         |
 |data.customer.referenceNumber  |String |SIM        |External ID provided by the company|                         |
-|data.certificate.model         |String |SIM        |Enum (A1, A3, NEOID)               |                         |
-|data.certificate.expirationDate|String |SIM        |Expiry date of the certificate     |Check the API Pattern RFC|
-|data.certificate.issueDate     |String |SIM        |Issue date of the certificate      |Check the API Pattern RFC|
+|data.certificate[*].id            |String |SIM        |Certificate Id (Database Id)   |                         |
+|data.certificate[*].model         |String |SIM        |Enum (A1, A3, NEOID)               |                         |
+|data.certificate[*].expirationDate|String |SIM        |Expiry date of the certificate     |Check the API Pattern RFC|
+|data.certificate[*].issueDate     |String |SIM        |Issue date of the certificate      |Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
