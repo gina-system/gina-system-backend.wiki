@@ -49,21 +49,23 @@
 
 <h2> Response Body </h2>
 
-| Path                              | Type  | Required  | Description                                  |  Observation            |
-|-----------------------------------|-------|-----------|----------------------------------------------|-------------------------|
-|data.customer.id                   |String |SIM        |Custumer Id (Database Id)                     |                         |
-|data.customer.name                 |String |SIM        |Full name of the customer                     |                         |
-|data.customer.cpf                  |String |SIM        |CPF number                                    |                         |
-|data.customer.brithDate            |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
-|data.customer.phoneNumber          |String |SIM        |Contact phone number                          |                         |
-|data.customer.email                |String |SIM        |Contact email address                         |                         |
-|data.customer.referenceNumber      |String |SIM        |External ID provided by the company           |                         |
-|data.certificates[*].id            |String |SIM        |Certificate Id (Database Id)                  |                         |
-|data.certificates[*].model         |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
-|data.certificates[*].expirationDate|String |SIM        |Expiry date of the certificate                |                         |
-|data.certificates[*].issueDate     |String |SIM        |Issue date of the certificate                 |                         |
-|data.audit.createdAt               |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
-|data.audit.updatedAt               |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
+| Path                               | Type  | Required  | Description                                     |  Observation            |
+|------------------------------------|-------|-----------|-------------------------------------------------|-------------------------|
+|data.customer.id                    |String |SIM        |Custumer Id (Database Id)                        |                         |
+|data.customer.name                  |String |SIM        |Full name of the customer                        |                         |
+|data.customer.cpf                   |String |SIM        |CPF number                                       |                         |
+|data.customer.brithDate             |String |SIM        |Date of birth                                    |Check the API Pattern RFC|
+|data.customer.phoneNumber           |String |SIM        |Contact phone number                             |                         |
+|data.customer.email                 |String |SIM        |Contact email address                            |                         |
+|data.customer.referenceNumber       |String |SIM        |External ID provided by the company              |                         |
+|data.certificates[*].id             |String |SIM        |Certificate Id (Database Id)                     |                         |
+|data.certificates[*].model          |String |SIM        |Enum (A1, A3, NEOID)                             |                         |
+|data.certificates[*].expirationDate |String |SIM        |Expiry date of the certificate                   |                         |
+|data.certificates[*].issueDate      |String |SIM        |Issue date of the certificate                    |                         |
+|data.certificates[*].audit.createdAt|String |SIM        |Date of when the certificate was registered      |                         |
+|data.certificates[*].audit.updatedAt|String |SIM        |Date of the last update to the certificate record|                         |
+|data.audit.createdAt                |String |SIM        |Date of when the customer was registered         |Check the API Pattern RFC|
+|data.audit.updatedAt                |String |SIM        |Date of the last update to the customer record   |Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
@@ -84,13 +86,21 @@
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
                 "expiration_date": "2025-08-23",
-                "issue_date": "2024-08-23"   
+                "issue_date": "2024-08-23",
+                "audit": {
+                    "createdAt": "2024-08-23",
+                    "updatedAt": "2024-08-23"
+                }
             },
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
                 "expiration_date": "2026-11-10",
-                "issue_date": "2024-08-23"   
+                "issue_date": "2024-08-23",
+                "audit": {
+                    "createdAt": "2024-08-23",
+                    "updatedAt": "2024-08-23"
+                }
             }
         ],
         "audit": {
@@ -163,21 +173,23 @@
 
 <h2> Response Body </h2>
 
-| Path                              | Type  | Required  | Description                                  |  Observation            |
-|-----------------------------------|-------|-----------|----------------------------------------------|-------------------------|
-|data.customer.id                   |String |SIM        |Custumer Id (Database Id)                     |                         |
-|data.customer.name                 |String |SIM        |Full name of the customer                     |                         |
-|data.customer.cpf                  |String |SIM        |CPF number                                    |                         |
-|data.customer.brithDate            |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
-|data.customer.phoneNumber          |String |SIM        |Contact phone number                          |                         |
-|data.customer.email                |String |SIM        |Contact email address                         |                         |
-|data.customer.referenceNumber      |String |SIM        |External ID provided by the company           |                         |
-|data.certificates[*].id            |String |SIM        |Certificate Id (Database Id)                  |                         |
-|data.certificates[*].model         |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
-|data.certificates[*].expirationDate|String |SIM        |Expiry date of the certificate                |Check the API Pattern RFC|
-|data.certificates[*].issueDate     |String |SIM        |Issue date of the certificate                 |Check the API Pattern RFC|
-|data.audit.createdAt               |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
-|data.audit.updatedAt               |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
+| Path                               | Type  | Required  | Description                                     |  Observation            |
+|------------------------------------|-------|-----------|-------------------------------------------------|-------------------------|
+|data.customer.id                    |String |SIM        |Custumer Id (Database Id)                        |                         |
+|data.customer.name                  |String |SIM        |Full name of the customer                        |                         |
+|data.customer.cpf                   |String |SIM        |CPF number                                       |                         |
+|data.customer.brithDate             |String |SIM        |Date of birth                                    |Check the API Pattern RFC|
+|data.customer.phoneNumber           |String |SIM        |Contact phone number                             |                         |
+|data.customer.email                 |String |SIM        |Contact email address                            |                         |
+|data.customer.referenceNumber       |String |SIM        |External ID provided by the company              |                         |
+|data.certificates[*].id             |String |SIM        |Certificate Id (Database Id)                     |                         |
+|data.certificates[*].model          |String |SIM        |Enum (A1, A3, NEOID)                             |                         |
+|data.certificates[*].expirationDate |String |SIM        |Expiry date of the certificate                   |Check the API Pattern RFC|
+|data.certificates[*].issueDate      |String |SIM        |Issue date of the certificate                    |Check the API Pattern RFC|
+|data.certificates[*].audit.createdAt|String |SIM        |Date of when the certificate was registered      |Check the API Pattern RFC|
+|data.certificates[*].audit.updatedAt|String |SIM        |Date of the last update to the certificate record|Check the API Pattern RFC|
+|data.audit.createdAt                |String |SIM        |Date of when the customer was registered         |Check the API Pattern RFC|
+|data.audit.updatedAt                |String |SIM        |Date of the last update to the customer record   |Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
@@ -198,13 +210,21 @@
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
                 "expiration_date": "2025-08-23",
-                "issue_date": "2024-08-23"   
+                "issue_date": "2024-08-23",
+                "audit": {
+                    "createdAt": "2024-08-23",
+                    "updatedAt": "2024-08-23"
+                }
             },
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
                 "expiration_date": "2026-11-10",
-                "issue_date": "2024-08-23"   
+                "issue_date": "2024-08-23",
+                "audit": {
+                    "createdAt": "2024-08-23",
+                    "updatedAt": "2024-08-23"
+                }
             }
         ],
         "audit": {
@@ -249,21 +269,23 @@ Responde body will 204 No Content
 
 <h2> Response Body </h2>
 
-| Path                              | Type  | Required  | Description                                  |  Observation            |
-|-----------------------------------|-------|-----------|----------------------------------------------|-------------------------|
-|data.customer.id                   |String |SIM        |Custumer Id (Database Id)                     |                         |
-|data.customer.name                 |String |SIM        |Full name of the customer                     |                         |
-|data.customer.cpf                  |String |SIM        |CPF number                                    |                         |
-|data.customer.brithDate            |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
-|data.customer.phoneNumber          |String |SIM        |Contact phone number                          |                         |
-|data.customer.email                |String |SIM        |Contact email address                         |                         |
-|data.customer.referenceNumber      |String |SIM        |External ID provided by the company           |                         |
-|data.certificates[*].id            |String |SIM       |Certificate Id (Database Id)                  |                         |
-|data.certificates[*].model         |String |SIM       |Enum (A1, A3, NEOID)                          |                         |
-|data.certificates[*].expirationDate|String |SIM       |Expiry date of the certificate                |Check the API Pattern RFC|
-|data.certificates[*].issueDate     |String |SIM       |Issue date of the certificate                 |Check the API Pattern RFC|
-|data.audit.createdAt               |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
-|data.audit.updatedAt               |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
+| Path                               | Type  | Required  | Description                                     |  Observation            |
+|------------------------------------|-------|-----------|-------------------------------------------------|-------------------------|
+|data.customer.id                    |String |SIM        |Custumer Id (Database Id)                        |                         |
+|data.customer.name                  |String |SIM        |Full name of the customer                        |                         |
+|data.customer.cpf                   |String |SIM        |CPF number                                       |                         |
+|data.customer.brithDate             |String |SIM        |Date of birth                                    |Check the API Pattern RFC|
+|data.customer.phoneNumber           |String |SIM        |Contact phone number                             |                         |
+|data.customer.email                 |String |SIM        |Contact email address                            |                         |
+|data.customer.referenceNumber       |String |SIM        |External ID provided by the company              |                         |
+|data.certificates[*].id             |String |SIM       |Certificate Id (Database Id)                      |                         |
+|data.certificates[*].model          |String |SIM       |Enum (A1, A3, NEOID)                              |                         |
+|data.certificates[*].expirationDate |String |SIM       |Expiry date of the certificate                    |Check the API Pattern RFC|
+|data.certificates[*].issueDate      |String |SIM       |Issue date of the certificate                     |Check the API Pattern RFC|
+|data.certificates[*].audit.createdAt|String |SIM       |Date of when the certificate was registered       |Check the API Pattern RFC|
+|data.certificates[*].audit.updatedAt|String |SIM       |Date of the last update to the certificate record |Check the API Pattern RFC|
+|data.audit.createdAt                |String |SIM        |Date of when the customer was registered         |Check the API Pattern RFC|
+|data.audit.updatedAt                |String |SIM        |Date of the last update to the customer record   |Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
@@ -284,13 +306,21 @@ Responde body will 204 No Content
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
                 "expiration_date": "2025-08-23",
-                "issue_date": "2024-08-23"   
+                "issue_date": "2024-08-23",
+                "audit": {
+                    "createdAt": "2024-08-23",
+                    "updatedAt": "2024-08-23"
+                }
             },
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
                 "expiration_date": "2026-11-10",
-                "issue_date": "2024-08-23"   
+                "issue_date": "2024-08-23",
+                "audit": {
+                    "createdAt": "2024-08-23",
+                    "updatedAt": "2024-08-23"
+                }
             }
         ],
         "audit": {
@@ -330,6 +360,8 @@ Responde body will 204 No Content
 |data.certificates[*].model           |String |SIM        |Enum (A1, A3, NEOID)                                         |                         |
 |data.certificates[*].expirationDate  |String |SIM        |Expiry date of the certificate                               |Check the API Pattern RFC|
 |data.certificates[*].issueDate       |String |SIM        |Issue date of the certificate                                |Check the API Pattern RFC|
+|data.certificates[*].audit.createdAt |String |SIM        |Date of when the certificate was registered                  |Check the API Pattern RFC|
+|data.certificates[*].audit.updatedAt |String |SIM        |Date of the last update to the certificate record            |Check the API Pattern RFC|
 |data.notifications[*].id             |String |SIM        |Notification Id (Database Id)                                |                         |
 |data.notifications[*].type           |String |SIM        |Type of notification. e.g., Birthday, Certificate            |                         |
 |data.notifications[*].triggerDate    |String |SIM        |Date when the notification is to be sent                     |                         |
@@ -359,13 +391,21 @@ Responde body will 204 No Content
                 "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                 "model": "A1",
                 "expiration_date": "2025-08-23",
-                "issue_date": "2024-08-23"   
+                "issue_date": "2024-08-23",
+                "audit": {
+                    "createdAt": "2024-08-23",
+                    "updatedAt": "2024-08-23"
+                }
             },
             {
                 "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                 "model": "A3",
                 "expiration_date": "2026-11-10",
-                "issue_date": "2024-08-23"   
+                "issue_date": "2024-08-23",
+                "audit": {
+                    "createdAt": "2024-08-23",
+                    "updatedAt": "2024-08-23"
+                }
             }
         ],
         "notifications": [
@@ -446,26 +486,28 @@ Responde body will 204 No Content
 
 <h2> Response Body </h2>
 
-| Path                                         | Type  | Required  | Description                                  |  Observation            |
-|----------------------------------------------|-------|-----------|----------------------------------------------|-------------------------|
-|data.page.number                              |Number |SIM        |The requested page number                     |                         |
-|data.page.size                                |Number |SIM        |The requested page size                       |                         |
-|data.page.sortDirection                       |String |SIM        |Page order                                    |                         |
-|data.page.createdAt                           |String |SIM        |Date to be used to filter                     |                         |
-|data.page.updatedAt                           |String |SIM        |Date to be used to filter                     |                         |
-|data.result[*].customer.id                    |String |SIM        |Custumer Id (Database Id)                     |                         |
-|data.result[*].customer.name                  |String |SIM        |Full name of the customer                     |                         |
-|data.result[*].customer.cpf                   |String |SIM        |CPF number                                    |                         |
-|data.result[*].customer.brithDate             |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
-|data.result[*].customer.phoneNumber           |String |SIM        |Contact phone number                          |                         |
-|data.result[*].customer.email                 |String |SIM        |Contact email address                         |                         |
-|data.result[*].customer.referenceNumber       |String |SIM        |External ID provided by the company           |                         |
-|data.result[*].certificates[*].id             |String |SIM        |Certificate Id (Database Id)                  |                         |
-|data.result[*].certificates[*].model          |String |SIM        |Enum (A1, A3, NEOID)                          |                         |
-|data.result[*].certificates[*].expirationDate |String |SIM        |Expiry date of the certificate                |                         |
-|data.result[*].certificates[*].issueDate      |String |SIM        |Issue date of the certificate                 |                         |
-|data.result[*].audit.createdAt                |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
-|data.result[*].audit.updatedAt                |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
+| Path                                         | Type  | Required  | Description                                      |  Observation            |
+|----------------------------------------------|-------|-----------|--------------------------------------------------|-------------------------|
+|data.page.number                              |Number |SIM        |The requested page number                         |                         |
+|data.page.size                                |Number |SIM        |The requested page size                           |                         |
+|data.page.sortDirection                       |String |SIM        |Page order                                        |                         |
+|data.page.createdAt                           |String |SIM        |Date to be used to filter                         |                         |
+|data.page.updatedAt                           |String |SIM        |Date to be used to filter                         |                         |
+|data.result[*].customer.id                    |String |SIM        |Custumer Id (Database Id)                         |                         |
+|data.result[*].customer.name                  |String |SIM        |Full name of the customer                         |                         |
+|data.result[*].customer.cpf                   |String |SIM        |CPF number                                        |                         |
+|data.result[*].customer.brithDate             |String |SIM        |Date of birth                                     |Check the API Pattern RFC|
+|data.result[*].customer.phoneNumber           |String |SIM        |Contact phone number                              |                         |
+|data.result[*].customer.email                 |String |SIM        |Contact email address                             |                         |
+|data.result[*].customer.referenceNumber       |String |SIM        |External ID provided by the company               |                         |
+|data.result[*].certificates[*].id             |String |SIM        |Certificate Id (Database Id)                      |                         |
+|data.result[*].certificates[*].model          |String |SIM        |Enum (A1, A3, NEOID)                              |                         |
+|data.result[*].certificates[*].expirationDate |String |SIM        |Expiry date of the certificate                    |                         |
+|data.result[*].certificates[*].issueDate      |String |SIM        |Issue date of the certificate                     |                         |
+|data.result[*].certificates[*].audit.createdAt|String |SIM        |Date of when the certificate was registered       |                         |
+|data.result[*].certificates[*].audit.updatedAt|String |SIM        |Date of the last update to the certificate record |                         |
+|data.result[*].audit.createdAt                |String |SIM        |Date of when the customer was registered          |Check the API Pattern RFC|
+|data.result[*].audit.updatedAt                |String |SIM        |Date of the last update to the customer record    |Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
@@ -495,13 +537,21 @@ Responde body will 204 No Content
                         "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                         "model": "A1",
                         "expiration_date": "2025-08-23",
-                        "issue_date": "2024-08-23"   
+                        "issue_date": "2024-08-23",
+                        "audit": {
+                            "createdAt": "2024-08-23",
+                            "updatedAt": "2024-08-23"
+                        }
                     },
                     {
                         "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                         "model": "A3",
                         "expiration_date": "2026-11-10",
-                        "issue_date": "2024-08-23"   
+                        "issue_date": "2024-08-23",
+                        "audit": {
+                            "createdAt": "2024-08-23",
+                            "updatedAt": "2024-08-23"
+                        }
                     }
                 ],
                 "audit": {
@@ -524,13 +574,21 @@ Responde body will 204 No Content
                         "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                         "model": "A1",
                         "expiration_date": "2025-08-23",
-                        "issue_date": "2024-08-23"   
+                        "issue_date": "2024-08-23",
+                        "audit": {
+                            "createdAt": "2024-08-23",
+                            "updatedAt": "2024-08-23"
+                        }
                     },
                     {
                         "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                         "model": "A3",
                         "expiration_date": "2026-11-10",
-                        "issue_date": "2024-08-23"   
+                        "issue_date": "2024-08-23",
+                        "audit": {
+                            "createdAt": "2024-08-23",
+                            "updatedAt": "2024-08-23"
+                        }
                     }
                 ],
                 "audit": {
@@ -546,20 +604,28 @@ Responde body will 204 No Content
                     "brithDate": "2000-01-20",
                     "phoneNumber": "+556194444444",
                     "email": "bruno@henrique.com",
-                    "referenceNumber": "1312345554",
+                    "referenceNumber": "1312345554"
                 },
                 "certificates": [
                     {
                         "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
                         "model": "A1",
                         "expiration_date": "2025-08-23",
-                        "issue_date": "2024-08-23"   
+                        "issue_date": "2024-08-23",
+                        "audit": {
+                            "createdAt": "2024-08-23",
+                            "updatedAt": "2024-08-23"
+                        }
                     },
                     {
                         "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
                         "model": "A3",
                         "expiration_date": "2026-11-10",
-                        "issue_date": "2024-08-23"   
+                        "issue_date": "2024-08-23",
+                        "audit": {
+                            "createdAt": "2024-08-23",
+                            "updatedAt": "2024-08-23"
+                        }
                     }
                 ],
                 "audit": {
