@@ -317,21 +317,28 @@ Responde body will 204 No Content
 
 <h2> Response Body </h2>
 
-| Path                              | Type  | Required  | Description                                  |  Observation            |
-|-----------------------------------|-------|-----------|----------------------------------------------|-------------------------|
-|data.customer.id                   |String |SIM        |Custumer Id (Database Id)                     |                         |
-|data.customer.name                 |String |SIM        |Full name of the customer                     |                         |
-|data.customer.cpf                  |String |SIM        |CPF number                                    |                         |
-|data.customer.brithDate            |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
-|data.customer.phoneNumber          |String |SIM        |Contact phone number                          |                         |
-|data.customer.email                |String |SIM        |Contact email address                         |                         |
-|data.customer.referenceNumber      |String |SIM        |External ID provided by the company           |                         |
-|data.certificates[*].id            |String |SIM       |Certificate Id (Database Id)                  |                         |
-|data.certificates[*].model         |String |SIM       |Enum (A1, A3, NEOID)                          |                         |
-|data.certificates[*].expirationDate|String |SIM       |Expiry date of the certificate                |Check the API Pattern RFC|
-|data.certificates[*].issueDate     |String |SIM       |Issue date of the certificate                 |Check the API Pattern RFC|
-|data.audit.createdAt               |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
-|data.audit.updatedAt               |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
+| Path                                | Type  | Required  | Description                                                 |  Observation            |
+|-------------------------------------|-------|-----------|-------------------------------------------------------------|-------------------------|
+|data.customer.id                     |String |SIM        |Custumer Id (Database Id)                                    |                         |
+|data.customer.name                   |String |SIM        |Full name of the customer                                    |                         |
+|data.customer.cpf                    |String |SIM        |CPF number                                                   |                         |
+|data.customer.brithDate              |String |SIM        |Date of birth                                                |Check the API Pattern RFC|
+|data.customer.phoneNumber            |String |SIM        |Contact phone number                                         |                         |
+|data.customer.email                  |String |SIM        |Contact email address                                        |                         |
+|data.customer.referenceNumber        |String |SIM        |External ID provided by the company                          |                         |
+|data.certificates[*].id              |String |SIM        |Certificate Id (Database Id)                                 |                         |
+|data.certificates[*].model           |String |SIM        |Enum (A1, A3, NEOID)                                         |                         |
+|data.certificates[*].expirationDate  |String |SIM        |Expiry date of the certificate                               |Check the API Pattern RFC|
+|data.certificates[*].issueDate       |String |SIM        |Issue date of the certificate                                |Check the API Pattern RFC|
+|data.notifications[*].id             |String |SIM        |Notification Id (Database Id)                                |                         |
+|data.notifications[*].type           |String |SIM        |Type of notification. e.g., Birthday, Certificate            |                         |
+|data.notifications[*].triggerDate    |String |SIM        |Date when the notification is to be sent                     |                         |
+|data.notifications[*].triggeredDate  |String |SIM        |Date when the notification was sent                          |                         |
+|data.notifications[*].isManualTrigger|String |SIM        |Boolean indicating if the notification was triggered manually|                         |
+|data.notifications[*].audit.createdAt|String |SIM        |Timestamp of when the notification was created               |                         |
+|data.notifications[*].audit.updatedAt|String |SIM        |When the register was updated                                |                         |
+|data.audit.createdAt                 |String |SIM        |Date of when the customer was registered                     |Check the API Pattern RFC|
+|data.audit.updatedAt                 |String |SIM        |Date of the last update to the customer record               |Check the API Pattern RFC|
 
 <h3>Payload Example</h3>
 
@@ -364,7 +371,6 @@ Responde body will 204 No Content
         "notifications": [
             {
                 "id": "79aae333-9045-4269-a2da-5d458b170b61",
-                "customerId": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
                 "type": "BIRTHDAY",
                 "triggerDate": "2025-04-18",
                 "triggeredDate": null,
@@ -376,7 +382,6 @@ Responde body will 204 No Content
             },
             {
                 "id": "d5cf4391-d803-4fec-a94c-db4f53182ea3",
-                "customerId": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
                 "type": "CERTIFICATE_EXPIRATION",
                 "triggerDate": "2025-08-20",
                 "triggeredDate": null,
@@ -388,7 +393,6 @@ Responde body will 204 No Content
             },
             {
                 "id": "f1fb60c5-6ef0-46f5-9e92-bcafb310ead1",
-                "customerId": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
                 "type": "CERTIFICATE_EXPIRATION",
                 "triggerDate": "2026-11-08",
                 "triggeredDate": null,
