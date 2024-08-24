@@ -304,6 +304,112 @@ Responde body will 204 No Content
 </details>
 
 <details>
+  <summary><h1>Find Customer and Notifications</h1></summary>
+  
+* Method: GET
+* URL: /api/v1/customers/{ID}/notifications
+
+<h2>Path Variable</h2>
+
+| Name                          | Type  | Required  | Description                       |  Observation            |
+|-------------------------------|-------|-----------|-----------------------------------|-------------------------|
+|ID                             |String |SIM        |Custumer Id (Database Id)          |                         |
+
+<h2> Response Body </h2>
+
+| Path                              | Type  | Required  | Description                                  |  Observation            |
+|-----------------------------------|-------|-----------|----------------------------------------------|-------------------------|
+|data.customer.id                   |String |SIM        |Custumer Id (Database Id)                     |                         |
+|data.customer.name                 |String |SIM        |Full name of the customer                     |                         |
+|data.customer.cpf                  |String |SIM        |CPF number                                    |                         |
+|data.customer.brithDate            |String |SIM        |Date of birth                                 |Check the API Pattern RFC|
+|data.customer.phoneNumber          |String |SIM        |Contact phone number                          |                         |
+|data.customer.email                |String |SIM        |Contact email address                         |                         |
+|data.customer.referenceNumber      |String |SIM        |External ID provided by the company           |                         |
+|data.certificates[*].id            |String |SIM       |Certificate Id (Database Id)                  |                         |
+|data.certificates[*].model         |String |SIM       |Enum (A1, A3, NEOID)                          |                         |
+|data.certificates[*].expirationDate|String |SIM       |Expiry date of the certificate                |Check the API Pattern RFC|
+|data.certificates[*].issueDate     |String |SIM       |Issue date of the certificate                 |Check the API Pattern RFC|
+|data.audit.createdAt               |String |SIM        |Date of when the customer was registered      |Check the API Pattern RFC|
+|data.audit.updatedAt               |String |SIM        |Date of the last update to the customer record|Check the API Pattern RFC|
+
+<h3>Payload Example</h3>
+
+```json
+{
+    "data": {
+        "customer": {
+            "id": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
+            "name": "Mateus Gomes da Silva Cardoso",
+            "cpf": "85251056435",
+            "brithDate": "1997-04-18",
+            "phoneNumber": "+5561922222222",
+            "email": "mateus@gmail.com",
+            "referenceNumber": "39494944"
+        },
+        "certificates": [
+            {
+                "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                "model": "A1",
+                "expiration_date": "2025-08-23",
+                "issue_date": "2024-08-23"   
+            },
+            {
+                "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                "model": "A3",
+                "expiration_date": "2026-11-10",
+                "issue_date": "2024-08-23"   
+            }
+        ],
+        "notifications": [
+            {
+                "id": "79aae333-9045-4269-a2da-5d458b170b61",
+                "customerId": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
+                "type": "BIRTHDAY",
+                "triggerDate": "2025-04-18",
+                "triggeredDate": null,
+                "isManualTrigger": null,
+                "audit": {
+                    "createdAt": "2024-08-23",
+                    "updatedAt": "2024-08-23"
+                }
+            },
+            {
+                "id": "d5cf4391-d803-4fec-a94c-db4f53182ea3",
+                "customerId": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
+                "type": "CERTIFICATE_EXPIRATION",
+                "triggerDate": "2025-08-20",
+                "triggeredDate": null,
+                "isManualTrigger": null,
+                "audit": {
+                    "createdAt": "2024-08-23",
+                    "updatedAt": "2024-08-23"
+                }
+            },
+            {
+                "id": "f1fb60c5-6ef0-46f5-9e92-bcafb310ead1",
+                "customerId": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
+                "type": "CERTIFICATE_EXPIRATION",
+                "triggerDate": "2026-11-08",
+                "triggeredDate": null,
+                "isManualTrigger": null,
+                "audit": {
+                    "createdAt": "2024-08-23",
+                    "updatedAt": "2024-08-23"
+                }
+            }
+        ],
+        "audit": {
+            "createdAt": "2024-08-23",
+            "updatedAt": "2024-08-23"
+        }
+    }
+}
+```
+
+</details>
+
+<details>
   <summary><h1>Search Customer</h1></summary>
   
 * Method: GET
