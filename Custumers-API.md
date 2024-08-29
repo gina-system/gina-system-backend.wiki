@@ -299,34 +299,34 @@ Responde body will 204 No Content
             "brithDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
-            "referenceNumber": "39494944"
-        },
-        "certificates": [
-            {
-                "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
-                "model": "A1",
-                "expirationDate": "2025-08-23T00:00:00.000Z",
-                "issueDate": "2024-08-23T00:00:00.000Z",
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
+            "referenceNumber": "39494944",
+            "certificates": [
+                {
+                    "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                    "model": "A1",
+                    "expirationDate": "2025-08-23T00:00:00.000Z",
+                    "issueDate": "2024-08-23T00:00:00.000Z",
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
+                    }
+                },
+                {
+                    "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                    "model": "A3",
+                    "expirationDate": "2026-11-10T00:00:00.000Z",
+                    "issueDate": "2024-08-23T00:00:00.000Z",
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
+                    }
                 }
-            },
-            {
-                "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
-                "model": "A3",
-                "expirationDate": "2026-11-10T00:00:00.000Z",
-                "issueDate": "2024-08-23T00:00:00.000Z",
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
-                }
+            ],
+            "audit": {
+                "createdAt": "2024-08-23T00:00:00.000Z",
+                "updatedAt": "2024-08-23T00:00:00.000Z"
             }
-        ],
-        "audit": {
-            "createdAt": "2024-08-23T00:00:00.000Z",
-            "updatedAt": "2024-08-23T00:00:00.000Z"
-        }
+        },
     }
 }
 ```
@@ -384,68 +384,68 @@ Responde body will 204 No Content
             "brithDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
-            "referenceNumber": "39494944"
-        },
-        "certificates": [
-            {
-                "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
-                "model": "A1",
-                "expirationDate": "2025-08-23T00:00:00.000Z",
-                "issueDate": "2024-08-23T00:00:00.000Z",
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
+            "referenceNumber": "39494944",
+            "certificates": [
+                {
+                    "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                    "model": "A1",
+                    "expirationDate": "2025-08-23T00:00:00.000Z",
+                    "issueDate": "2024-08-23T00:00:00.000Z",
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
+                    }
+                },
+                {
+                    "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                    "model": "A3",
+                    "expirationDate": "2026-11-10T00:00:00.000Z",
+                    "issueDate": "2024-08-23T00:00:00.000Z",
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
+                    }
                 }
-            },
-            {
-                "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
-                "model": "A3",
-                "expirationDate": "2026-11-10T00:00:00.000Z",
-                "issueDate": "2024-08-23T00:00:00.000Z",
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
+            ],
+            "notifications": [
+                {
+                    "id": "79aae333-9045-4269-a2da-5d458b170b61",
+                    "type": "BIRTHDAY",
+                    "triggerDate": "2025-04-18T00:00:00.000Z",
+                    "triggeredDate": null,
+                    "isManualTrigger": null,
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
+                    }
+                },
+                {
+                    "id": "d5cf4391-d803-4fec-a94c-db4f53182ea3",
+                    "type": "CERTIFICATE_EXPIRATION",
+                    "triggerDate": "2024-08-20T00:00:00.000Z",
+                    "triggeredDate": null,
+                    "isManualTrigger": null,
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
+                    }
+                },
+                {
+                    "id": "f1fb60c5-6ef0-46f5-9e92-bcafb310ead1",
+                    "type": "CERTIFICATE_EXPIRATION",
+                    "triggerDate": "2026-11-08T00:00:00.000Z",
+                    "triggeredDate": null,
+                    "isManualTrigger": null,
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
+                    }
                 }
+            ],
+            "audit": {
+                "createdAt": "2024-08-23T00:00:00.000Z",
+                "updatedAt": "2024-08-23T00:00:00.000Z"
             }
-        ],
-        "notifications": [
-            {
-                "id": "79aae333-9045-4269-a2da-5d458b170b61",
-                "type": "BIRTHDAY",
-                "triggerDate": "2025-04-18T00:00:00.000Z",
-                "triggeredDate": null,
-                "isManualTrigger": null,
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
-                }
-            },
-            {
-                "id": "d5cf4391-d803-4fec-a94c-db4f53182ea3",
-                "type": "CERTIFICATE_EXPIRATION",
-                "triggerDate": "2024-08-20T00:00:00.000Z",
-                "triggeredDate": null,
-                "isManualTrigger": null,
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
-                }
-            },
-            {
-                "id": "f1fb60c5-6ef0-46f5-9e92-bcafb310ead1",
-                "type": "CERTIFICATE_EXPIRATION",
-                "triggerDate": "2026-11-08T00:00:00.000Z",
-                "triggeredDate": null,
-                "isManualTrigger": null,
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
-                }
-            }
-        ],
-        "audit": {
-            "createdAt": "2024-08-23T00:00:00.000Z",
-            "updatedAt": "2024-08-23T00:00:00.000Z"
         }
     }
 }
@@ -530,33 +530,33 @@ Responde body will 204 No Content
                     "brithDate": "1997-04-18T00:00:00.000Z",
                     "phoneNumber": "+5561922222222",
                     "email": "mateus@gmail.com",
-                    "referenceNumber": "39494944"
-                },
-                "certificates": [
-                    {
-                        "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
-                        "model": "A1",
-                        "expirationDate": "2025-08-23T00:00:00.000Z",
-                        "issueDate": "2024-08-23T00:00:00.000Z",
-                        "audit": {
-                            "createdAt": "2024-08-23T00:00:00.000Z",
-                            "updatedAt": "2024-08-23T00:00:00.000Z"
+                    "referenceNumber": "39494944",
+                    "certificates": [
+                        {
+                            "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                            "model": "A1",
+                            "expirationDate": "2025-08-23T00:00:00.000Z",
+                            "issueDate": "2024-08-23T00:00:00.000Z",
+                            "audit": {
+                                "createdAt": "2024-08-23T00:00:00.000Z",
+                                "updatedAt": "2024-08-23T00:00:00.000Z"
+                            }
+                        },
+                        {
+                            "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                            "model": "A3",
+                            "expirationDate": "2026-11-10T00:00:00.000Z",
+                            "issueDate": "2024-08-23T00:00:00.000Z",
+                            "audit": {
+                                "createdAt": "2024-08-23T00:00:00.000Z",
+                                "updatedAt": "2024-08-23T00:00:00.000Z"
+                            }
                         }
-                    },
-                    {
-                        "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
-                        "model": "A3",
-                        "expirationDate": "2026-11-10T00:00:00.000Z",
-                        "issueDate": "2024-08-23T00:00:00.000Z",
-                        "audit": {
-                            "createdAt": "2024-08-23T00:00:00.000Z",
-                            "updatedAt": "2024-08-23T00:00:00.000Z"
-                        }
+                    ],
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
                     }
-                ],
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             },
             {
@@ -567,33 +567,33 @@ Responde body will 204 No Content
                     "brithDate": "1999-01-20T00:00:00.000Z",
                     "phoneNumber": "+556193333333",
                     "email": "lucas@victor.com",
-                    "referenceNumber": "43423444"
-                },
-                "certificates": [
-                    {
-                        "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
-                        "model": "A1",
-                        "expirationDate": "2025-08-23T00:00:00.000Z",
-                        "issueDate": "2024-08-23T00:00:00.000Z",
-                        "audit": {
-                            "createdAt": "2024-08-23T00:00:00.000Z",
-                            "updatedAt": "2024-08-23T00:00:00.000Z"
+                    "referenceNumber": "43423444",
+                    "certificates": [
+                        {
+                            "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                            "model": "A1",
+                            "expirationDate": "2025-08-23T00:00:00.000Z",
+                            "issueDate": "2024-08-23T00:00:00.000Z",
+                            "audit": {
+                                "createdAt": "2024-08-23T00:00:00.000Z",
+                                "updatedAt": "2024-08-23T00:00:00.000Z"
+                            }
+                        },
+                        {
+                            "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                            "model": "A3",
+                            "expirationDate": "2026-11-10T00:00:00.000Z",
+                            "issueDate": "2024-08-23T00:00:00.000Z",
+                            "audit": {
+                                "createdAt": "2024-08-23T00:00:00.000Z",
+                                "updatedAt": "2024-08-23T00:00:00.000Z"
+                            }
                         }
-                    },
-                    {
-                        "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
-                        "model": "A3",
-                        "expirationDate": "2026-11-10T00:00:00.000Z",
-                        "issueDate": "2024-08-23T00:00:00.000Z",
-                        "audit": {
-                            "createdAt": "2024-08-23T00:00:00.000Z",
-                            "updatedAt": "2024-08-23T00:00:00.000Z"
-                        }
+                    ],
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
                     }
-                ],
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             },
             {
@@ -604,33 +604,33 @@ Responde body will 204 No Content
                     "brithDate": "2000-01-20T00:00:00.000Z",
                     "phoneNumber": "+556194444444",
                     "email": "bruno@henrique.com",
-                    "referenceNumber": "1312345554"
-                },
-                "certificates": [
-                    {
-                        "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
-                        "model": "A1",
-                        "expirationDate": "2025-08-23T00:00:00.000Z",
-                        "issueDate": "2024-08-23T00:00:00.000Z",
-                        "audit": {
-                            "createdAt": "2024-08-23T00:00:00.000Z",
-                            "updatedAt": "2024-08-23T00:00:00.000Z"
+                    "referenceNumber": "1312345554",
+                    "certificates": [
+                        {
+                            "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                            "model": "A1",
+                            "expirationDate": "2025-08-23T00:00:00.000Z",
+                            "issueDate": "2024-08-23T00:00:00.000Z",
+                            "audit": {
+                                "createdAt": "2024-08-23T00:00:00.000Z",
+                                "updatedAt": "2024-08-23T00:00:00.000Z"
+                            }
+                        },
+                        {
+                            "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                            "model": "A3",
+                            "expirationDate": "2026-11-10T00:00:00.000Z",
+                            "issueDate": "2024-08-23T00:00:00.000Z",
+                            "audit": {
+                                "createdAt": "2024-08-23T00:00:00.000Z",
+                                "updatedAt": "2024-08-23T00:00:00.000Z"
+                            }
                         }
-                    },
-                    {
-                        "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
-                        "model": "A3",
-                        "expirationDate": "2026-11-10T00:00:00.000Z",
-                        "issueDate": "2024-08-23T00:00:00.000Z",
-                        "audit": {
-                            "createdAt": "2024-08-23T00:00:00.000Z",
-                            "updatedAt": "2024-08-23T00:00:00.000Z"
-                        }
+                    ],
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
                     }
-                ],
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
                 }
             }
         ]
