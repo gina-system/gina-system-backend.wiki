@@ -29,20 +29,20 @@
             "brithDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
-            "referenceNumber": "39494944"
-        },
-        "certificates": [
-            {
-                "model": "A1",
-                "expirationDate": "2025-08-23T00:00:00.000Z",
-                "issueDate": "2024-08-23T00:00:00.000Z"   
-            },
-            {
-                "model": "A3",
-                "expirationDate": "2026-11-10T00:00:00.000Z",
-                "issueDate": "2024-08-23T00:00:00.000Z"   
-            }
-        ]
+            "referenceNumber": "39494944",
+            "certificates": [
+                {
+                    "model": "A1",
+                    "expirationDate": "2025-08-23T00:00:00.000Z",
+                    "issueDate": "2024-08-23T00:00:00.000Z"
+                },
+                {
+                    "model": "A3",
+                    "expirationDate": "2026-11-10T00:00:00.000Z",
+                    "issueDate": "2024-08-23T00:00:00.000Z"
+                }
+            ]
+        }
     }
 }
 ```
@@ -79,33 +79,33 @@
             "brithDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
-            "referenceNumber": "39494944"
-        },
-        "certificates": [
-            {
-                "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
-                "model": "A1",
-                "expirationDate": "2025-08-23T00:00:00.000Z",
-                "issueDate": "2024-08-23T00:00:00.000Z",
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
+            "referenceNumber": "39494944",
+            "certificates": [
+                {
+                    "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                    "model": "A1",
+                    "expirationDate": "2025-08-23T00:00:00.000Z",
+                    "issueDate": "2024-08-23T00:00:00.000Z",
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
+                    }
+                },
+                {
+                    "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                    "model": "A3",
+                    "expirationDate": "2026-11-10T00:00:00.000Z",
+                    "issueDate": "2024-08-23T00:00:00.000Z",
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
+                    }
                 }
-            },
-            {
-                "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
-                "model": "A3",
-                "expirationDate": "2026-11-10T00:00:00.000Z",
-                "issueDate": "2024-08-23T00:00:00.000Z",
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
-                }
+            ],
+            "audit": {
+                "createdAt": "2024-08-23T00:00:00.000Z",
+                "updatedAt": "2024-08-23T00:00:00.000Z"
             }
-        ],
-        "audit": {
-            "createdAt": "2024-08-23T00:00:00.000Z",
-            "updatedAt": "2024-08-23T00:00:00.000Z"
         }
     }
 }
@@ -151,22 +151,22 @@
             "brithDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
-            "referenceNumber": "39494944"
-        },
-        "certificates": [
-            {
-                "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
-                "model": "A1",
-                "expirationDate": "2024-08-23T00:00:00.000Z",
-                "issueDate": "2024-08-23T00:00:00.000Z"   
-            },
-            {
-                "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
-                "model": "A3",
-                "expirationDate": "2026-11-10T00:00:00.000Z",
-                "issueDate": "2024-08-23T00:00:00.000Z"   
-            }
-        ],
+            "referenceNumber": "39494944",
+            "certificates": [
+                {
+                    "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                    "model": "A1",
+                    "expirationDate": "2024-08-23T00:00:00.000Z",
+                    "issueDate": "2024-08-23T00:00:00.000Z"
+                },
+                {
+                    "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                    "model": "A3",
+                    "expirationDate": "2026-11-10T00:00:00.000Z",
+                    "issueDate": "2024-08-23T00:00:00.000Z"
+                }
+            ]
+        }
     }
 }
 ```
@@ -203,33 +203,33 @@
             "brithDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
-            "referenceNumber": "39494944"
-        },
-        "certificates": [
-            {
-                "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
-                "model": "A1",
-                "expirationDate": "2025-08-23T00:00:00.000Z",
-                "issueDate": "2024-08-23",
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
+            "referenceNumber": "39494944",
+            "certificates": [
+                {
+                    "id": "1f7e4365-6931-47c2-8ee2-66260674fc3b",
+                    "model": "A1",
+                    "expirationDate": "2025-08-23T00:00:00.000Z",
+                    "issueDate": "2024-08-23",
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
+                    }
+                },
+                {
+                    "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
+                    "model": "A3",
+                    "expirationDate": "2026-11-10T00:00:00.000Z",
+                    "issueDate": "2024-08-23T00:00:00.000Z",
+                    "audit": {
+                        "createdAt": "2024-08-23T00:00:00.000Z",
+                        "updatedAt": "2024-08-23T00:00:00.000Z"
+                    }
                 }
-            },
-            {
-                "id": "2c28d9ae-0a58-4cf3-be59-4515f172d76e",
-                "model": "A3",
-                "expirationDate": "2026-11-10T00:00:00.000Z",
-                "issueDate": "2024-08-23T00:00:00.000Z",
-                "audit": {
-                    "createdAt": "2024-08-23T00:00:00.000Z",
-                    "updatedAt": "2024-08-23T00:00:00.000Z"
-                }
+            ],
+            "audit": {
+                "createdAt": "2024-08-23T00:00:00.000Z",
+                "updatedAt": "2024-08-23T00:00:00.000Z"
             }
-        ],
-        "audit": {
-            "createdAt": "2024-08-23T00:00:00.000Z",
-            "updatedAt": "2024-08-23T00:00:00.000Z"
         }
     }
 }
