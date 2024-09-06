@@ -365,8 +365,8 @@ Responde body will 204 No Content
 |data.notifications[*].id             |String |SIM        |Notification Id (Database Id)                                |                         |
 |data.notifications[*].type           |String |SIM        |Type of notification. e.g., Birthday, Certificate            |                         |
 |data.notifications[*].triggerDate    |String |SIM        |Date when the notification is to be sent                     |                         |
-|data.notifications[*].triggeredDate  |String |SIM        |Date when the notification was sent                          |                         |
-|data.notifications[*].isManualTrigger|String |SIM        |Boolean indicating if the notification was triggered manually|                         |
+|data.notifications[*].triggeredDate  |String |Não        |Date when the notification was sent                          |                         |
+|data.notifications[*].isManualTrigger|String |Não        |Boolean indicating if the notification was triggered manually|                         |
 |data.notifications[*].audit.createdAt|String |SIM        |Timestamp of when the notification was created               |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
 |data.notifications[*].audit.updatedAt|String |SIM        |When the register was updated                                |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
 |data.audit.createdAt                 |String |SIM        |Date of when the customer was registered                     |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
