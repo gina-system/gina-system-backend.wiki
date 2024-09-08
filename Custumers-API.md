@@ -10,7 +10,7 @@
 |-----------------------------------|-------|-----------|-----------------------------------|-------------------------|
 |data.customer.name                 |String |SIM        |Full name of the customer          |                         |
 |data.customer.document             |String |SIM        |CPF or CNPJ number                 |                         |
-|data.customer.brithDate            |String |SIM        |Date of birth                      |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
+|data.customer.birthDate           |String |SIM        |Date of birth                      |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
 |data.customer.phoneNumber          |String |SIM        |Contact phone number               |                         |
 |data.customer.email                |String |SIM        |Contact email address              |                         |
 |data.customer.referenceNumber      |String |SIM        |External ID provided by the company|                         |
@@ -26,7 +26,7 @@
         "customer": {
             "name": "Mateus Gomes da Silva Cardoso",
             "document": "85251056435",
-            "brithDate": "1997-04-18T00:00:00.000Z",
+            "birthDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944",
@@ -54,7 +54,7 @@
 |data.customer.id                    |String |SIM        |Custumer Id (Database Id)                        |                         |
 |data.customer.name                  |String |SIM        |Full name of the customer                        |                         |
 |data.customer.document              |String |SIM        |CPF or CNPJ number                               |                         |
-|data.customer.brithDate             |String |SIM        |Date of birth                                    |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
+|data.customer.birthDate             |String |SIM        |Date of birth                                    |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
 |data.customer.phoneNumber           |String |SIM        |Contact phone number                             |                         |
 |data.customer.email                 |String |SIM        |Contact email address                            |                         |
 |data.customer.referenceNumber       |String |SIM        |External ID provided by the company              |                         |
@@ -76,7 +76,7 @@
             "id": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
             "name": "Mateus Gomes da Silva Cardoso",
             "document": "85251056435",
-            "brithDate": "1997-04-18T00:00:00.000Z",
+            "birthDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944",
@@ -131,7 +131,7 @@
 |-----------------------------------|-------|-----------|-----------------------------------|-------------------------|
 |data.customer.name                 |String |SIM        |Full name of the customer          |                         |
 |data.customer.document             |String |SIM        |CPF or CNPJ                        |                         |
-|data.customer.brithDate            |String |SIM        |Date of birth                      |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
+|data.customer.birthDate            |String |SIM        |Date of birth                      |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
 |data.customer.phoneNumber          |String |SIM        |Contact phone number               |                         |
 |data.customer.email                |String |SIM        |Contact email address              |                         |
 |data.customer.referenceNumber      |String |SIM        |External ID provided by the company|                         |
@@ -148,7 +148,7 @@
         "customer": {
             "name": "Mateus Gomes da Silva Cardoso",
             "document": "85251056435",
-            "brithDate": "1997-04-18T00:00:00.000Z",
+            "birthDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944",
@@ -178,7 +178,7 @@
 |data.customer.id                    |String |SIM        |Custumer Id (Database Id)                        |                         |
 |data.customer.name                  |String |SIM        |Full name of the customer                        |                         |
 |data.customer.document              |String |SIM        |CPF or CNPJ                                      |                         |
-|data.customer.brithDate             |String |SIM        |Date of birth                                    |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
+|data.customer.birthDate             |String |SIM        |Date of birth                                    |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
 |data.customer.phoneNumber           |String |SIM        |Contact phone number                             |                         |
 |data.customer.email                 |String |SIM        |Contact email address                            |                         |
 |data.customer.referenceNumber       |String |SIM        |External ID provided by the company              |                         |
@@ -200,7 +200,7 @@
             "id": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
             "name": "Mateus Gomes da Silva Cardoso",
             "document": "85251056435",
-            "brithDate": "1997-04-18T00:00:00.000Z",
+            "birthDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944",
@@ -274,7 +274,7 @@ Responde body will 204 No Content
 |data.customer.id                    |String |SIM        |Custumer Id (Database Id)                         |                         |
 |data.customer.name                  |String |SIM        |Full name of the customer                         |                         |
 |data.customer.document              |String |SIM        |CPF or CNPJ                                       |                         |
-|data.customer.brithDate             |String |SIM        |Date of birth                                     |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
+|data.customer.birthDate             |String |SIM        |Date of birth                                     |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
 |data.customer.phoneNumber           |String |SIM        |Contact phone number                              |                         |
 |data.customer.email                 |String |SIM        |Contact email address                             |                         |
 |data.customer.referenceNumber       |String |SIM        |External ID provided by the company               |                         |
@@ -296,7 +296,7 @@ Responde body will 204 No Content
             "id": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
             "name": "Mateus Gomes da Silva Cardoso",
             "document": "85251056435",
-            "brithDate": "1997-04-18T00:00:00.000Z",
+            "birthDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944",
@@ -352,7 +352,7 @@ Responde body will 204 No Content
 |data.customer.id                     |String |SIM        |Custumer Id (Database Id)                                    |                         |
 |data.customer.name                   |String |SIM        |Full name of the customer                                    |                         |
 |data.customer.document               |String |SIM        |CPF or CNPJ                                                  |                         |
-|data.customer.brithDate              |String |SIM        |Date of birth                                                |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
+|data.customer.birthDate              |String |SIM        |Date of birth                                                |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
 |data.customer.phoneNumber            |String |SIM        |Contact phone number                                         |                         |
 |data.customer.email                  |String |SIM        |Contact email address                                        |                         |
 |data.customer.referenceNumber        |String |SIM        |External ID provided by the company                          |                         |
@@ -381,7 +381,7 @@ Responde body will 204 No Content
             "id": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
             "name": "Mateus Gomes da Silva Cardoso",
             "document": "85251056435",
-            "brithDate": "1997-04-18T00:00:00.000Z",
+            "birthDate": "1997-04-18T00:00:00.000Z",
             "phoneNumber": "+5561922222222",
             "email": "mateus@gmail.com",
             "referenceNumber": "39494944",
@@ -471,7 +471,7 @@ Responde body will 204 No Content
 |id                             |String |NÃO        |Custumer Id (Database Id)                     |                         |
 |name                           |String |NÃO        |Full name of the customer                     |                         |
 |document                       |String |NÃO        |CPF or CNPJ                                   |                         |
-|brithDate                      |String |NÃO        |Date of birth                                 |                         |
+|birthDate                      |String |NÃO        |Date of birth                                 |                         |
 |phoneNumber                    |String |NÃO        |Contact phone number                          |                         |
 |email                          |String |NÃO        |Contact email address                         |                         |
 |referenceNumber                |String |NÃO        |External ID provided by the company           |                         |
@@ -482,7 +482,7 @@ Responde body will 204 No Content
 
 <h3>URL Example</h3>
 
-`/api/v1/customers?pageNumber=1&pageSize=10&sortDirection=ASC&createdAt=2024-04-24T00:00:00.000Z&updatedAt=2025-04-22T00:00:00.000Z&id=e3e8de7c-d0b1-4d46-8c9a-df28e2e62526&name=Mateus&document=85251056435&brithDate=1997-04-18T00:00:00.000Z&phoneNumber=61922222222&email=mateus@gmail&referenceNumber=39494944&certificateId=2c28d9ae-0a58-4cf3-be59-4515f172d76e&certificateModel=A1&certificateExpirationDate=2025-08-23T00:00:00.000Z&certificateIssueDate=2024-08-23T00:00:00.000Z`
+`/api/v1/customers?pageNumber=1&pageSize=10&sortDirection=ASC&createdAt=2024-04-24T00:00:00.000Z&updatedAt=2025-04-22T00:00:00.000Z&id=e3e8de7c-d0b1-4d46-8c9a-df28e2e62526&name=Mateus&document=85251056435&birthDate=1997-04-18T00:00:00.000Z&phoneNumber=61922222222&email=mateus@gmail&referenceNumber=39494944&certificateId=2c28d9ae-0a58-4cf3-be59-4515f172d76e&certificateModel=A1&certificateExpirationDate=2025-08-23T00:00:00.000Z&certificateIssueDate=2024-08-23T00:00:00.000Z`
 
 <h2> Response Body </h2>
 
@@ -496,7 +496,7 @@ Responde body will 204 No Content
 |data.result[*].customer.id                    |String |SIM        |Custumer Id (Database Id)                         |                         |
 |data.result[*].customer.name                  |String |SIM        |Full name of the customer                         |                         |
 |data.result[*].customer.document              |String |SIM        |CPF or CNPJ                                       |                         |
-|data.result[*].customer.brithDate             |String |SIM        |Date of birth                                     |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
+|data.result[*].customer.birthDate             |String |SIM        |Date of birth                                     |[Check the API Pattern RFC](https://github.com/gina-system/gina-system-backend/wiki/RFC-API-Patterns#padr%C3%B5es-de-datas)|
 |data.result[*].customer.phoneNumber           |String |SIM        |Contact phone number                              |                         |
 |data.result[*].customer.email                 |String |SIM        |Contact email address                             |                         |
 |data.result[*].customer.referenceNumber       |String |SIM        |External ID provided by the company               |                         |
@@ -527,7 +527,7 @@ Responde body will 204 No Content
                     "id": "e3e8de7c-d0b1-4d46-8c9a-df28e2e62526",
                     "name": "Mateus Gomes da Silva Cardoso",
                     "document": "85251056435",
-                    "brithDate": "1997-04-18T00:00:00.000Z",
+                    "birthDate": "1997-04-18T00:00:00.000Z",
                     "phoneNumber": "+5561922222222",
                     "email": "mateus@gmail.com",
                     "referenceNumber": "39494944",
@@ -564,7 +564,7 @@ Responde body will 204 No Content
                     "id": "2673b90e-9b16-45b9-9d65-33b8415dc13b",
                     "name": "Lucas Victor",
                     "document": "20577380001",
-                    "brithDate": "1999-01-20T00:00:00.000Z",
+                    "birthDate": "1999-01-20T00:00:00.000Z",
                     "phoneNumber": "+556193333333",
                     "email": "lucas@victor.com",
                     "referenceNumber": "43423444",
@@ -601,7 +601,7 @@ Responde body will 204 No Content
                     "id": "2673b90e-9b16-45b9-9d65-33b8415dc13b",
                     "name": "Bruno Henrique",
                     "document": "37155287458",
-                    "brithDate": "2000-01-20T00:00:00.000Z",
+                    "birthDate": "2000-01-20T00:00:00.000Z",
                     "phoneNumber": "+556194444444",
                     "email": "bruno@henrique.com",
                     "referenceNumber": "1312345554",
